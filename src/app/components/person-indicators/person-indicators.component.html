@@ -1,0 +1,121 @@
+<div class="accord-card" *ngIf="personIndicatorList?.length >0">
+  <ion-row class="indicatorItem" [class]="lastItem? '':'midItem'"
+    *ngFor="let person of personIndicatorList;let lastItem=last" (click)="ShowIndicatorList(person)">
+    <ion-col class="mx-2">
+      <ion-label class="fontBold {{person.ExportLstMainWorkSet.Color.trim()}}label" style="width:100% !important;">
+        {{person?.ExportLstMainWorkSet?.SecurityStatus}} </ion-label>
+    </ion-col>
+    <ion-col size="2" class="h-100 p-3" style="text-align: end !important"
+      *ngIf="(person?.ExportLstMainWorkSet?.SecurityStatus?.trim() != 'حكم حبس  غير نهائي')">
+      <img src="../../../../assets/img/three-dots.svg" class="m-auto  mb-1" />
+    </ion-col>
+  </ion-row>
+</div>
+
+<ion-modal mode="md" [initialBreakpoint]="1" [isOpen]="openIndicatorDetailList" canDismiss="true" [breakpoints]="[0,1]"
+  (willDismiss)="closeIndicatorDetailList()">
+  <ion-header class="modalheader px-3 mt-4">
+    <div class="{{selectedIndicatorColor}}Title my-3">
+      <ion-label class="fontBold fs-16"> {{selectedIndicatorTitle}}
+      </ion-label>
+    </div>
+  </ion-header>
+  <div style="overflow-y: scroll !important;
+       overflow-x: hidden !important;height: 100% ;"><ion-card class="addressCard mb-4  card rounded  m-2"
+      *ngFor="let indicatorValue of indicatorDetailList;let i=index;let last =last" [class]="!last?'':'lastModalCard'">
+
+      <ion-row class="rowlabel m-0 p-0">
+
+        <ion-col size="7" class="m-0 p-0">
+          <ion-label class="label-title fontMedium ">الجهة</ion-label>
+        </ion-col>
+        <ion-col size="5" class="p-0 pl-1 m-0 text-start d-flex "
+          style="padding-right: 1rem !important; justify-content: flex-end !important;">
+          <img width="16px" style="padding-bottom: 3px; margin-left: 0.5rem;" src="./assets/img/icons/cal.svg">
+          <ion-label class=" label-title fontMedium  ">
+
+            {{indicatorValue?.ExportGrpMainWorkSet?.Date | dateFormat}}
+          </ion-label>
+        </ion-col>
+      </ion-row>
+      <ion-row class="rowValue m-0 p-0">
+
+        <ion-col class="m-0 p-0">
+          <ion-label class="label-value fontBold">
+            {{indicatorValue.ExportGrpMainWorkSet.OrganizationName}}
+          </ion-label>
+        </ion-col>
+      </ion-row>
+      <ion-row class="rowlabel m-0 p-0">
+        <ion-col class="m-0 p-0">
+          <ion-label class="label-title fontMedium">التهمة</ion-label>
+        </ion-col>
+      </ion-row>
+      <ion-row class="rowValue m-0 p-0">
+        <ion-col class="m-0 p-0">
+          <ion-label class="label-value fontBold">{{indicatorValue.ExportGrpMainWorkSet.CrimeType}}</ion-label>
+        </ion-col>
+      </ion-row>
+      <ion-row class="rowlabel m-0 p-0">
+        <ion-col class="m-0 p-0">
+          <ion-label class="label-title fontMedium ">ملاحظات</ion-label>
+        </ion-col>
+      </ion-row>
+      <ion-row class="rowValue m-0 p-0">
+        <ion-col class="m-0 p-0">
+          <ion-label class="label-value fontBold"> {{indicatorValue.ExportGrpMainWorkSet.Note}}
+          </ion-label>
+        </ion-col>
+      </ion-row>
+    </ion-card>
+  </div>
+</ion-modal>
+
+
+
+<ion-modal mode="md" [initialBreakpoint]="1" [isOpen]="openMarineCraftLicense" canDismiss="true" [breakpoints]="[0,1]"
+  (willDismiss)="closeIndicatorDetailList()">
+  <ion-header class="modalheader px-3 mt-4">
+    <div class="{{selectedIndicatorColor}}Title my-3">
+      <ion-label class="fontBold fs-16"> {{selectedIndicatorTitle}}
+      </ion-label>
+    </div>
+  </ion-header>
+  <div style="overflow-y: scroll !important;
+           overflow-x: hidden !important;height: 100% ;">
+    <ion-card class="addressCard mb-4  card rounded  m-2" *ngIf="marineDrivingLicenseDetails">
+
+      <ion-row class="rowlabel m-0 p-0">
+        <ion-col class="m-0 p-0">
+          <ion-label class="label-title fontMedium">نوع الرخصة</ion-label>
+        </ion-col>
+      </ion-row>
+      <ion-row class="rowValue m-0 p-0">
+        <ion-col class="m-0 p-0">
+          <ion-label class="label-value fontBold">{{marineDrivingLicenseDetails?.LicTypDesc}}</ion-label>
+        </ion-col>
+      </ion-row>
+      <ion-row class="rowlabel m-0 p-0">
+        <ion-col class="m-0 p-0">
+          <ion-label class="label-title fontMedium">تاريخ الإصدار</ion-label>
+        </ion-col>
+      </ion-row>
+      <ion-row class="rowValue m-0 p-0">
+        <ion-col class="m-0 p-0">
+          <ion-label class="label-value fontBold">{{marineDrivingLicenseDetails?.IssueDate}}</ion-label>
+        </ion-col>
+      </ion-row>
+      <ion-row class="rowlabel m-0 p-0">
+        <ion-col class="m-0 p-0">
+          <ion-label class="label-title fontMedium">تاريخ الإنتهاء</ion-label>
+        </ion-col>
+      </ion-row>
+      <ion-row class="rowValue m-0 p-0">
+        <ion-col class="m-0 p-0">
+          <ion-label class="label-value fontBold">{{marineDrivingLicenseDetails?.ExpiryDate}}</ion-label>
+        </ion-col>
+      </ion-row>
+    </ion-card>
+  </div>
+
+</ion-modal>

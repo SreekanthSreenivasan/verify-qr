@@ -1,0 +1,147 @@
+<app-rased-header pageTitle="المخالفات المرورية خلال 24 ساعة" [listCount]="violationsLst?.length"></app-rased-header>
+<ion-content>
+  <app-search-bar [filterTerm]="filterTerm" (filterChanged)="filterChanged($event)"
+    [placeholderTitle]="'بحث في المخالفات'"></app-search-bar>
+  <div class="SearchListdiv m-auto">
+    <span (click)="showDetails(violationDetail)"
+      *ngFor="let violationDetail of violationsLst | searchFilter:filterTerm; let l = count; let last = last; let CardIndex=index">
+      <ion-card class="card rounded mx-1 my-4" *ngIf="l >0" [class.last-item]="last">
+        <ion-row>
+          <ion-col class="p-0">
+            <ion-label class="label-title fontBold">
+              <i class="bi bi-clock" style="margin-left: 0.4rem"></i>
+              {{violationDetail?.ExportGrpKuwaitViolationDetails?.DateHappened}} &nbsp;
+              {{violationDetail?.ExportGrpKuwaitViolationDetails?.TimeHappened |
+              timeFormat}}
+            </ion-label>
+          </ion-col>
+          <ion-col class="label-title fontSemiBold" size="1">
+            <img src="assets/img/three-dots.svg" class="w-90" alt="">
+          </ion-col>
+        </ion-row>
+        <ion-row class="rowlabel">
+          <ion-label class="label-title fontSemiBold">رقم المخالفة </ion-label>
+        </ion-row>
+        <ion-row class="rowValue">
+          <ion-col size="9" class="m-0 p-0">
+            <ion-label class="label-value fontBold text-primary">
+              {{violationDetail?.ExportGrpKuwaitViolationDetails?.TicketNumber}}-{{violationDetail?.ExportGrpKuwaitViolationDetails?.BookNumber}}-{{violationDetail?.ExportGrpKuwaitViolationDetails?.Year}}-{{violationDetail?.ExportGrpKuwaitViolationDetails?.PublicOrgNumber}}
+            </ion-label>
+          </ion-col>
+          <ion-col class="my-0 p-0 ion-text-end">
+            <span class="badge badge-phoenix p-1 badge-phoenix-info">
+              {{violationDetail?.ExportGrpKuwaitViolationDetails?.Type=='I'?'غير مباشرة':"مباشرة"}}</span>
+          </ion-col>
+        </ion-row>
+        <ion-row class="rowlabel">
+          <ion-label class="label-title fontSemiBold">المركبة</ion-label>
+        </ion-row>
+        <ion-row class="rowValue">
+          <ion-label class="label-value fontBold">
+            {{violationDetail?.ExportGrpKuwaitViolationDetails?.Make}}
+            &nbsp;{{violationDetail?.ExportGrpKuwaitViolationDetails?.Model}}
+            &nbsp;{{violationDetail?.ExportGrpKuwaitViolationDetails?.MajorColor}}
+            &nbsp;{{violationDetail?.ExportGrpKuwaitViolationDetails?.YearOfManufacture}}
+          </ion-label>
+        </ion-row>
+        <span [id]="'details_'+ violationDetail?.ExportGrpKuwaitViolationDetails?.TicketNumber" class="hideDetailsRow">
+          <ion-row class="rowlabel">
+            <ion-label class="label-title fontSemiBold"> مكان المخالفة</ion-label>
+          </ion-row>
+          <ion-row class="rowValue fontBold w-100"
+            *ngIf="violationDetail?.ExportGrpKuwaitViolationDetails?.PlaceOfViolation?.indexOf(',')<=-1;else other_content">
+
+            {{violationDetail?.ExportGrpKuwaitViolationDetails?.PlaceOfViolation}}
+          </ion-row>
+          <ng-template #other_content><ion-row class="rowValue fontBold w-100">
+              <app-map-preview (click)="$event.stopPropagation(); goToMap(violationDetail)"
+                [componentName]="'last24_'+violationDetail?.ExportGrpKuwaitViolationDetails?.TicketNumber" class="w-100"
+                *ngIf="violationDetail?.ExportGrpKuwaitViolationDetails?.PlaceOfViolation"
+                [selectedLocation]="violationDetail?.ExportGrpKuwaitViolationDetails?.PlaceOfViolation"></app-map-preview>
+            </ion-row></ng-template>
+
+
+          <ion-row class="rowlabel">
+            <ion-label class="label-title fontSemiBold"> المالك</ion-label>
+          </ion-row>
+          <ion-row class="rowValue">
+            <ion-label class="label-value fontBold">
+              {{violationDetail?.ExportGrpKuwaitViolationDetails?.OwnerNameAr}}
+            </ion-label>
+          </ion-row>
+          <ion-row class="rowlabel">
+            <ion-label class="label-title fontSemiBold"> التهم</ion-label>
+          </ion-row>
+          <ion-row class="rowValue">
+            <ion-label class="label-value fontBold">
+              {{violationDetail?.ExportGrpKuwaitViolationDetails?.Violation1Description}}
+            </ion-label>
+            <br />
+            <ion-label class="label-value fontBold">
+              {{violationDetail.ExportGrpKuwaitViolationDetails?.Violation2Description}}
+            </ion-label>
+            <br />
+            <ion-label class="label-value fontBold">
+              {{violationDetail.ExportGrpKuwaitViolationDetails?.Violation3Description}}
+            </ion-label>
+            <br />
+            <ion-label class="label-value fontBold">
+              {{violationDetail?.ExportGrpKuwaitViolationDetails?.Violation4Description}}
+            </ion-label>
+            <br />
+            <ion-label class="label-value fontBold">
+              {{violationDetail.ExportGrpKuwaitViolationDetails?.Violation5Description}}
+            </ion-label>
+            <br />
+            <ion-label class="label-value fontBold">
+              {{violationDetail.ExportGrpKuwaitViolationDetails?.Violation6Description}}
+            </ion-label>
+            <br />
+          </ion-row>
+          <ion-row
+            *ngIf="violationDetail?.violationImgs?.Image1 != null || violationDetail?.violationImgs?.Image2 != null">
+            <ion-card (click)="$event.stopPropagation();" class="card my-4">
+              <swiper-container [modules]="swiperModules" dir="ltr" [pagination]="{ clickable: true }"
+                [navigation]="true" [loop]="false">
+                <swiper-slide class="slide-container" *ngIf="violationDetail?.violationImgs?.Image1 != null">
+                  <pinch-zoom [minScale]="1" [auto-zoom-out]="false">
+                    <img (click)="$event.stopPropagation();showImage(violationDetail?.violationImgs?.Image1)"
+                      [src]="'data:image/jpg;base64,' + violationDetail?.violationImgs?.Image1">
+                  </pinch-zoom>
+                </swiper-slide>
+                <swiper-slide class="slide-container" *ngIf="violationDetail?.violationImgs?.Image2 != null">
+                  <pinch-zoom [minScale]="1" [auto-zoom-out]="false">
+                    <img (click)="$event.stopPropagation();showImage(violationDetail?.violationImgs?.Image2)"
+                      [src]="'data:image/jpg;base64,' + violationDetail?.violationImgs?.Image2">
+                  </pinch-zoom>
+                </swiper-slide>
+              </swiper-container>
+            </ion-card>
+            <!-- <ion-col size="6" [hidden]="violationDetail?.violationImgs?.Image1== null"
+              (click)="showImage(violationDetail?.violationImgs?.Image1)"><img
+                [src]="'data:image/jpg;base64,' + violationDetail?.violationImgs?.Image1"></ion-col>
+            <ion-col size="6" [hidden]="violationDetail?.violationImgs?.Image2== null"
+              (click)="showImage(violationDetail?.violationImgs?.Image2)"><img
+                [src]="'data:image/jpg;base64,' + violationDetail?.violationImgs?.Image2"></ion-col> -->
+          </ion-row>
+
+        </span>
+      </ion-card>
+      <span *ngIf="l==0">
+        <ion-label class="label-title fontSemiBold"> لا توجد بيانات </ion-label>
+      </span>
+    </span>
+  </div>
+  <ion-row class="text-center mb-3">
+    <ion-col size="6" class="m-auto">
+      <button class="btn btn-primary ml-1 fontBold" type="button" (click)="createNewViolation()">
+        مخالفة جديدة
+      </button>
+    </ion-col>
+    <ion-col size="6" class="m-auto">
+      <button class="btn btn-outline-primary me-1 mb-1 fontBold" type="button" (click)="goBack()">
+        تراجع
+      </button>
+    </ion-col>
+  </ion-row>
+</ion-content>

@@ -1,0 +1,53 @@
+<ion-content class="pin-card">
+  <div class="pinHeader fontSemiBold p-2">
+    <ion-grid>
+      <!-- <ion-row calss="w-100 text-center">
+        <div class="col-2 closeDiv align-items-center d-grid " (click)="closePopup()">
+          <svg width="15" height="15" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8.9992 9L1 1M1.00085 9L9 1" stroke="white" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+                    </div>
+        </ion-row> -->
+      <ion-row class="ion-justify-content-center">
+        <img src='assets/Rased-white-Log-small.svg' width="40" alt="">
+      </ion-row>
+    </ion-grid>
+  </div>
+  @if(useCase == 'update-device'){
+  <div class="ion-text-center">
+    <label class=" mt-4 mb-4 fontBold pinLabel grey">
+      تطبيق راصد يعمل على جهاز واحد فقط لكل مستخدم
+    </label><br>
+    <label class="fontSemiBold pinLabel mb-4 ">هل ترغب بالتحويل الى هذا الجهاز؟</label>
+  </div>
+  }
+  @else {
+  <div class="ion-text-center">
+    <label class="mt-4 mb-1 fontBold pinLabel grey">
+       يجب السماح بإستقبال الاشعارات
+    </label><br>
+    <label class="mb-4 fontBold pinLabel grey">
+      الهامة التي ستصل إليك
+   </label>
+    <!-- <label class="fontSemiBold pinLabel mb-4 ">يرجى السماح بالإشعارات للمتابعة مع التطبيق</label> -->
+  </div>
+  }
+  <div class="mb-2">
+    <ion-grid>
+      <ion-row>
+        <ion-col size="6">
+          <button class="btn btn-primary actionbtn btn-submit m-auto" (click)="confirm()">
+            <ion-label class="fs-12 fontBold sc-ion-label-md-h sc-ion-label-md-s md label-rtl hydrated">
+              {{useCase == 'update-device' ? 'تأكيد' : 'السماح'}}
+            </ion-label></button>
+        </ion-col>
+        <ion-col size="6">
+          <button class="btn btn-outline-primary actionbtn btn-submit m-auto" (click)="closePopup()">
+            <ion-label class="fs-12 fontBold sc-ion-label-md-h sc-ion-label-md-s md label-rtl hydrated">
+              تراجع
+            </ion-label></button>
+        </ion-col>
+      </ion-row>
+    </ion-grid>
+  </div>
+</ion-content>

@@ -1,0 +1,150 @@
+<ion-header>
+  <ion-row class="w-100 text-center mb-3 me-1 mt-6 ">
+    <div class="col-2 align-items-center d-grid mx-3 " (click)="closePopup()">
+      <img src="../../../../assets/img/icons_images/back.svg" width="10"
+        style="margin-right: 16px !important; margin-top: 0.25rem !important;">
+    </div>
+  </ion-row>
+
+  <ion-row class="prfl-card w-90 py-3 mb-4">
+    <div class=" d-flex justify-content-center flex-column align-items-center w-100 pb-2">
+      <img class="user-photo rounded-circle" width="55px" height="55px"
+        [ngClass]=" currentUser?.photo =='' ?  'user-photo p-1' : ''"
+        [src]="currentUser?.photo !=''? currentUser.photo: '../../../assets/img/NoImg-gray.svg' ">
+      <ion-label class="w-100 text-center fontBold fs-20 mt-2">{{currentUser?.userFullName}}</ion-label>
+      <ion-label class="user-id f-17 fontSemiBold">{{currentUser?.userId}}</ion-label>
+    </div>
+    <div>
+      <ion-row class="d-flex justify-content-start my-1 w-100 align-items-center">
+        <img class="ms-4 me-3" width="20px" height="20px" src="assets/img/icons_images/star.svg" alt="">
+        <ion-label class="f-16 fontSemiBold">{{currentUser?.currentRank}}</ion-label>
+      </ion-row>
+      <ion-row class="d-flex justify-content-start my-1 w-100 align-items-center">
+        <img class="ms-4 me-3" width="20px" height="20px" src="assets/img/icons_images/building.svg" alt="">
+        <ion-label class="f-16 fontSemiBold">{{currentUser?.deparment}}</ion-label>
+      </ion-row>
+      <ion-row class="d-flex justify-content-start my-1 w-100 align-items-center">
+        <img class="ms-4 me-3" width="20px" height="20px" src="assets/img/icons_images/expired-Calender.svg" alt="">
+        <ion-label class="f-16 fontSemiBold">{{currentUser?.expiryDate?.trim() | dateFormat }}</ion-label>
+      </ion-row>
+    </div>
+  </ion-row>
+
+</ion-header>
+<ion-content class="popover-content">
+  <!-- -------------------------------------------------------------------------- -->
+  <div class="accordion-cont w-90">
+
+    <!-- <ion-row class="menuRow" (click)="goTo('/user-statistics-violations')">
+      <ion-col>
+        <img class="dashboard-icon mx-2" src="../../../../assets/img/icons_images/userStat.svg" width="20px">
+        <label class="fontBold vlabel"> إحصائية رصد المخالفات للمستخدم </label>
+      </ion-col>
+      <ion-col size="2" class="h-100" style="text-align: end !important">
+        <img src="../../../../assets/img/left-arrow.svg" class="m-auto" style="margin-left: 0.5rem !important;" />
+      </ion-col>
+    </ion-row>
+
+     <ion-row class="menuRow" (click)="goTo('/supervisor-statistics-violations')">
+      <ion-col>
+        <img class="dashboard-icon mx-2" src="../../../../assets/img/icons_images/stat.svg" width="20px">
+        <label class="fontBold vlabel">إحصائية مخالفات المرور</label>
+      </ion-col>
+      <ion-col size="2" class="h-100" style="text-align: end !important">
+        <img src="../../../../assets/img/left-arrow.svg" class="m-auto" style="margin-left: 0.5rem !important;" />
+      </ion-col>
+    </ion-row> -->
+    <ion-row class="menuRow" (click)="goTo('/violation-inquiry')">
+      <ion-col>
+        <img class="dashboard-icon mx-2" src="../../../../assets/img/icons_images/stat.svg" width="20px">
+        <label class="fontBold vlabel">إحصائية رصد المخالفات</label>
+      </ion-col>
+      <ion-col size="2" class="h-100" style="text-align: end !important">
+        <img src="../../../../assets/img/left-arrow.svg" class="m-auto" style="margin-left: 0.5rem !important;" />
+      </ion-col>
+    </ion-row>
+
+    <ion-row class="menuRow" (click)="goTo('/notifications')">
+      <ion-col>
+        <img class="dashboard-icon mx-2" src="../../../../assets/img/notification-new.svg" width="20px">
+        <label class="fontBold vlabel">الإشعارات</label>
+      </ion-col>
+      <ion-col size="2" class="h-100" style="text-align: end !important">
+        <img src="../../../../assets/img/left-arrow.svg" class="m-auto" style="margin-left: 0.5rem !important;" />
+      </ion-col>
+    </ion-row>
+
+
+    <ion-row class="menuRow" (click)="goTo('/onboarding-intro')">
+      <ion-col>
+        <img class="dashboard-icon mx-2" src="../../../../assets/img/icons_images/userGuide.svg" width="20px">
+        <label class="fontBold vlabel"> دليل استخدام راصد</label>
+      </ion-col>
+      <ion-col size="2" class="h-100" style="text-align: end !important">
+        <img src="../../../../assets/img/left-arrow.svg" class="m-auto" style="margin-left: 0.5rem !important;" />
+      </ion-col>
+    </ion-row>
+
+    <ion-row class="menuRow" (click)="changePassword()">
+      <ion-col>
+        <img class="dashboard-icon mx-2" src="../../../assets/img/icons_images/lock.svg" width="20px" height="20px">
+        <label class="fontBold vlabel"> تغيير كلمة المرور
+        </label>
+      </ion-col>
+      <ion-col size="2" class="h-100" style="text-align: end !important">
+        <img src="../../../../assets/img/left-arrow.svg" class="m-auto" style="margin-left: 0.5rem !important;" />
+      </ion-col>
+    </ion-row>
+
+    <ion-row class="menuRow" (click)="changePin()">
+      <ion-col>
+        <img class="dashboard-icon mx-2" src="../../../assets/img/icons_images/pin.svg" width="20px">
+        <label class="fontBold vlabel">تغيير الرمز الشخصي</label>
+      </ion-col>
+      <ion-col size="2" class="h-100" style="text-align: end !important">
+        <img src="../../../../assets/img/left-arrow.svg" class="m-auto" style="margin-left: 0.5rem !important;" />
+      </ion-col>
+    </ion-row>
+
+    <ion-row class="menuRow" (click)="isThemeModalOpen =true">
+      <ion-col>
+        <img class="dashboard-icon mx-2" [src]="this.selectedThemeImg" width="20px">
+        <label class="fontBold vlabel">وضع ألوان الشاشة</label>
+      </ion-col>
+      <ion-col size="2" class="h-100" style="text-align: end !important">
+        <img src="../../../../assets/img/left-arrow.svg" class="m-auto" style="margin-left: 0.5rem !important;" />
+      </ion-col>
+    </ion-row>
+  </div>
+  <hr>
+  <ion-row class="m-auto btn-row"><button
+      class="btn sign-out-btn  m-auto fontBold ion-text-start d-flex justify-content-between align-items-center"
+      (click)="logout()">
+      <img src="../../../assets/img/icons_images/signout.svg" class="m-2 icon-img " width="20px">
+      <span class="flex-grow-1 mx-1 fs-17 fontBold">
+        تسجيل الخروج
+      </span>
+      <svg width="24" class="ms-2" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path
+          d="M15.9183 17.5018L14.8868 18.5328L8.02051 11.665L14.8868 4.79865L15.9181 5.82975L10.0826 11.665L15.9183 17.5018Z"
+          fill="#FFFFFF" />
+      </svg>
+    </button>
+  </ion-row>
+  <ion-row class="text-center"><label class="vlabel m-auto fontSemiBold" style="font-size: 18px !important;"> الإصدار
+      {{versionNo}}</label> </ion-row>
+</ion-content>
+<ion-modal #theme canDismiss="true" [initialBreakpoint]="0.75" [breakpoints]="[0,0.75]" [isOpen]="isThemeModalOpen"
+  (willDismiss)="this.isThemeModalOpen = false">
+  <ion-content class="ion-padding">
+    <ion-row class="my-3" *ngFor="let theme of themeList " (click)="changeTheme(theme)">
+      <ion-col size="2">
+        <img class="rounded-circle menu-icon p-1" width="20" [src]="theme?.iconURL">
+      </ion-col>
+      <ion-col size="9">
+        <label class="label-value fontSemiBold">
+          {{theme.description}}</label>
+      </ion-col>
+    </ion-row>
+  </ion-content>
+</ion-modal>

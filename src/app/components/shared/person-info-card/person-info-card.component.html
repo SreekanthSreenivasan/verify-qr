@@ -1,0 +1,21 @@
+<ion-row [ngClass]="customClass">
+  <ion-col size="4">
+    <div class="photoDiv">
+      <img class="person-img rounded-circle" *ngIf="personImg !='' && personImg" [src]="personImg"
+        (click)="showImg(personImg)">
+      <div class="person-img rounded-circle" *ngIf="personImg =='' || !personImg"></div>
+    </div>
+  </ion-col>
+  <ion-col class="person-info-col">
+    <div class="row">
+      <ion-label class="personName fontBold">
+        {{personName}}
+      </ion-label>
+    </div>
+    <div class="row">
+      <ion-label class="personNumber fontSemiBold">
+        {{personNumber}}
+      </ion-label>
+    </div>
+  </ion-col>
+</ion-row>

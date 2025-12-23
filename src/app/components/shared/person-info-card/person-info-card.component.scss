@@ -1,0 +1,35 @@
+.person-img {
+    border: 0.5px solid var(--profile-border-light-color);
+    ;
+    margin: auto !important;
+    height: 70px;
+    width: 70px;
+    object-fit: cover !important;
+}
+
+.photoDiv {
+    border-radius: 100%;
+    border: 1px solid var(--profile-border-light-color);
+    align-items: center;
+    display: grid;
+    width: 80px !important;
+    height: 80px !important;
+    margin: auto;
+}
+
+.personNumber {
+    color: var(--person-Number) !important;
+    font-size: 20px !important; //after new font
+    letter-spacing: 3px !important;
+
+}
+
+.personName {
+    color: var(--menuLbl);
+    text-align: right;
+    font-size: 17px; //after new font
+}
+
+.person-info-col {
+    padding: 1.5rem 0 0 0.5rem !important
+}

@@ -1,0 +1,24 @@
+<ion-card class="pin-card card">
+  @if (showSuccessAnimation) {
+  <div class="success-animation">
+    <svg class="checkmark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52">
+      <circle class="checkmark__circle" cx="26" cy="26" r="25" fill="none" />
+      <path class="checkmark__check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8" />
+    </svg>
+  </div>
+  }
+  @else {
+  <div class="pinHeader  p-3">
+    <ion-label class="fontSemiBold">{{title}}</ion-label>
+  </div>
+  <div dir="ltr">
+    <label class="ion-text-center mt-4  fontSemiBold pinLabel"> أنشأ رمز شخصي لتطبيق راصد
+    </label><br>
+    <label class="fontSemiBold pinLabel mb-2">مكون من 6 أرقام</label>
+    <div class="ion-text-center pin mb-2">
+      <ng-otp-input isPasswordInput="true" allowNumbersOnly="true" class="fontBold pinLabel"
+        (onInputChange)="checkPin($event)" [config]="otpOptions"></ng-otp-input>
+    </div>
+  </div>
+  }
+</ion-card>

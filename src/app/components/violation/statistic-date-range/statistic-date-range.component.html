@@ -1,0 +1,33 @@
+<ion-content>
+  <ion-row class="pt-5">
+    <label class="fontBold formTitle ">تحديد فترة الإحصائية</label>
+  </ion-row>
+  <ion-row class="form-group my-3">
+    <div class="form-floating" (click)="showDatePoppver()">
+      <input class="form-control fontBold" type="text" readonly="true" placeholder="حدد التاريخ"
+        [value]="selectedDate" />
+
+      <label class="fontMedium">حدد التاريخ</label>
+    </div>
+  </ion-row>
+  <ion-row class="my-5">
+    <button class="btn btn-submit btn-primary" (click)="showStatistics()">
+      عرض الإحصائية
+    </button>
+  </ion-row>
+</ion-content>
+
+
+<ion-popover mode="ios" [isOpen]="showDatePopover" (didDismiss)="showDatePopover =false">
+  <ion-datetime mode="md" size="cover" #datetime [showDefaultTitle]="true" [showDefaultButtons]="true"
+    locale="ar-KW-u-nu-latn" (ionChange)='changedDate(datetime?.value)' (ionCancel)="showDatePopover =false"
+    min="2024-07-01T00:00:00" [max]="today" presentation="date">
+    <span slot="title">حدد التاريخ</span>
+    <ion-buttons slot="buttons" style="width: 320px;">
+      <ion-button color="primary" class="fontBold fs-14" (click)="datetime.confirm()">تم</ion-button>
+
+      <ion-button color="primary" class="cancelBtn fontBold fs-14" (click)="datetime.cancel()">تراجع</ion-button>
+    </ion-buttons>
+
+  </ion-datetime>
+</ion-popover>

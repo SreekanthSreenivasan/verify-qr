@@ -1,0 +1,171 @@
+.sectionDiv {
+  border-top: 0.5px solid var(--formBorderColor);
+  // border-bottom: 0.5px solid var(--phoenix-border-color);
+  padding: 1rem 0px !important;
+}
+
+.violationCard {
+  border: 0.5px solid var(--formBorderColor) !important;
+  width: 90% !important;
+  box-shadow: none;
+  margin: auto !important;
+  padding: 1rem;
+  border-radius: 6px !important;
+}
+
+.indicator-row {
+  width: 95% !important;
+  margin: 0.5rem auto !important;
+}
+
+.indicator-div {
+  text-align: center !important;
+  border-radius: 6px !important;
+  border: 0.5px solid #CC1B00 !important;
+  align-items: center;
+  display: flex;
+  padding: 0.2rem 0.5rem !important;
+  margin: 0.5rem 0.5rem 0rem !important;
+
+  ion-label {
+    color: #CC1B00;
+    text-align: center;
+    margin: auto !important;
+    font-size: 16px !important; //after new font
+  }
+}
+
+.form-check-input {
+  --checkbox-background-checked: var(--phoenix-primary-dark) !important;
+  --border-color-checked: var(--phoenix-primary-dark) !important;
+  --background: var(--phoenix-emphasis-bg) !important;
+  --checkbox-background: var(--phoenix-emphasis-bg) !important;
+  --size: 20px !important;
+  height: 20px !important;
+  width: 20px !important;
+  margin: auto !important;
+}
+
+.check-input {
+  height: 20px !important;
+  width: 20px !important;
+  margin: auto 1rem !important;
+}
+
+.form-check-input:checked {
+  background-color: var(--phoenix-primary-dark) !important;
+  background-image: var(--phoenix-form-check-bg-image);
+}
+
+.title-icon {
+  font-size: 20px !important;
+  height: 20px !important;
+  display: inline-block;
+  // margin-top: 0.25rem !important;
+  margin-left: 0.5rem !important;
+  margin-bottom: 0.5rem !important;
+  color: var(--phoenix-primary-dark) !important;
+
+}
+
+.title-div {
+  text-align: center !important;
+  border-radius: 6px !important;
+  border: 0.5px solid var(--formBorderColor) !important;
+  background-color: var(--phoenix-emphasis-bg) !important;
+  align-items: center;
+  display: flex;
+  padding: 0.2rem 0.5rem !important;
+  margin: 0.5rem 1rem !important;
+
+  ion-label {
+    color: var(--phoenix-primary-dark) !important;
+    text-align: center;
+    margin: auto !important;
+    font-size: 16px !important; //after new font
+  }
+}
+
+.title-label {
+  color: var(--phoenix-primary-dark) !important;
+  text-align: center;
+  margin: 0.5rem 1.25rem !important;
+  font-size: 17px !important; //after new font
+}
+
+.speedCard {
+  border: 0.5px solid var(--formBorderColor) !important;
+  width: 90% !important;
+  box-shadow: none;
+  margin: auto !important;
+  padding: 0.5rem 0rem !important;
+  border-radius: 6px !important;
+
+}
+
+.speedCardHeader {
+  color: #868C9E !important;
+  font-size: 16px !important; //after new font
+  padding: 0 0 0.5rem !important;
+  border-bottom: 0.5px solid var(--formBorderColor) !important;
+}
+
+.imgViolationCard {
+  border: 0.5px solid var(--formBorderColor) !important;
+  width: 140px !important;
+  height: 100px !important;
+  box-shadow: none;
+  margin: auto !important;
+  border-radius: 6px !important;
+}
+
+.violation-img {
+  margin: auto !important;
+  height: 150px;
+  width: 95px;
+  object-fit: cover !important;
+}
+
+.deleteIcon {
+  color: var(--phoenix-danger-dark) !important;
+  position: absolute;
+  top: -7px;
+  left: -2px;
+}
+
+.input_counter {
+  color: var(--accordion-label) !important;
+  font-size: 16px; //after new font
+  direction: rtl;
+  float: left;
+}
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.number-input {
+  position: relative;
+  width: fit-content;
+  max-height: 60px !important;
+
+
+}
+
+.form-control:disabled,
+.form-control[readonly] {
+  background-color: transparent !important;
+}
+
+textarea {
+  height: 90px !important;
+}
+
+ion-radio {
+  --color: var(--formBorderColor) !important;
+  --color-checked: var(--phoenix-primary-dark) !important;
+  --checkbox-background-checked: var(--phoenix-primary-dark) !important;
+  --border-color-checked: var(--phoenix-primary-dark) !important;
+}

@@ -1,0 +1,9 @@
+@import "/src/theme/violation-style.scss";
+
+.mapborder {
+    border-radius: 6px !important;
+}
+
+hr {
+    border-color: var(--formBorderColor) !important;
+}

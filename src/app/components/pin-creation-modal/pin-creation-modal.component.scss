@@ -1,0 +1,84 @@
+.pinLabel {
+  font-size: 18px !important; //after new font
+  color: var(--menuLbl) !important;
+}
+
+.pinHeader {
+  min-height: 65px !important;
+  background: var(--phoenix-primary-dark) !important;
+  color: var(--phoenix-white) !important;
+  font-size: 18px !important;
+}
+
+.btn-outline-primary {
+  height: 35px !important;
+  width: 30% !important;
+  margin: 0 auto 16px !important;
+}
+
+.pin-card {
+  width: 90% !important;
+  justify-self: center;
+  border-radius: 10px !important;
+}
+
+.success-animation {
+  display: flex;
+  justify-content: center;
+  align-items: center !important;
+  min-height: 246px !important;
+}
+
+.checkmark {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  display: block;
+  stroke-width: 2;
+  stroke: var(--phoenix-success) !important;
+  stroke-miterlimit: 10;
+  box-shadow: inset 0px 0px 0px var(--phoenix-success) !important;
+  animation: fill .4s ease-in-out .4s forwards, scale .3s ease-in-out .9s both;
+}
+
+.checkmark__circle {
+  stroke-dasharray: 166;
+  stroke-dashoffset: 166;
+  stroke-width: 2;
+  stroke-miterlimit: 10;
+  stroke: var(--phoenix-success) !important;
+  fill: var(--phoenix-card-bg);
+  animation: stroke 0.6s cubic-bezier(0.65, 0, 0.45, 1) forwards;
+
+}
+
+.checkmark__check {
+  transform-origin: 50% 50%;
+  stroke-dasharray: 48;
+  stroke-dashoffset: 48;
+  animation: stroke 0.3s cubic-bezier(0.65, 0, 0.45, 1) 0.8s forwards;
+}
+
+@keyframes stroke {
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes scale {
+
+  0%,
+  100% {
+    transform: none;
+  }
+
+  50% {
+    transform: scale3d(1.1, 1.1, 1);
+  }
+}
+
+@keyframes fill {
+  100% {
+    box-shadow: inset 0px 0px 0px 30px var(--phoenix-success) !important;
+  }
+}

@@ -1,0 +1,497 @@
+[
+	{
+		"Code": 3,
+		"Message": "No Violations present in this Date Range",
+		"MessageAR": "لا توجد مخالفات في هذه الفترة"
+	},
+	{
+		"Code": 4,
+		"Message": "From Date cannot be more than To Date",
+		"MessageAR": "تأكد من تاريخ بداية الفترة اقل من تاريخ النهاية"
+	},
+	{
+		"Code": 5,
+		"Message": "Date Range should not be more than 1 month",
+		"MessageAR": "الفترة يجب ان تكون أقل من اسبوعين "
+	},
+	{
+		"Code": 6,
+		"Message": "From and To Dates must be in the same English Calendar Year",
+		"MessageAR": "تأكد من تاريخ بداية و تاريخ نهاية الفترة"
+	},
+	{
+		"Code": 7,
+		"Message": "No Authority to use this service",
+		"MessageAR": "ليس لديك صلاحية لاستخدام هذه الخدمة"
+	},
+	{
+		"Code": 8,
+		"Message": "From/To Dates cannot be Future dated",
+		"MessageAR": "تأكد من تاريخ بداية و تاريخ نهاية الفترة"
+	},
+	{
+		"Code": 9,
+		"Message": "Next Ticket Year and Number must be provided",
+		"MessageAR": "Next Ticket Year and Number must be provided"
+	},
+	{
+		"Code": 10,
+		"Message": "Both From and To Dates must be supplied",
+		"MessageAR": "تأكد من تاريخ بداية و تاريخ نهاية الفترة"
+	},
+	{
+		"Code": 2,
+		"Message": "YOU ARE NOT AUTHORIZED TO USE THIS OPTION",
+		"MessageAR": "ليس لديك صلاحية"
+	},
+	{
+		"Code": 100,
+		"Message": "Input criteria not provided",
+		"MessageAR": "لم يتم توفير معايير الإدخال"
+	},
+	{
+		"Code": 101,
+		"Message": "Invalid ClientID/Password combination for requested Web Service.",
+		"MessageAR": "خطأ في كلمة المرور"
+	},
+	{
+		"Code": 102,
+		"Message": "Invalid Person Number",
+		"MessageAR": "خطأ في رقم الموحد"
+	},
+	{
+		"Code": 103,
+		"Message": "Invalid Civil Id Number",
+		"MessageAR": "خطأ في الرقم المدني"
+	},
+	{
+		"Code": 104,
+		"Message": "Invalid Passport Number",
+		"MessageAR": "خطأ في رقم الجواز"
+	},
+	{
+		"Code": 105,
+		"Message": "Invalid GCC Number",
+		"MessageAR": "رقم الهوية الخليجية غير صحيح"
+	},
+	{
+		"Code": 106,
+		"Message": "o Many Persons found. Add more criteria",
+		"MessageAR": "ادخل بيانات اكثر"
+	},
+	{
+		"Code": 107,
+		"Message": "Persons not found for given criteria",
+		"MessageAR": "لا توجد بيانات"
+	},
+	{
+		"Code": 108,
+		"Message": "Invalid Vehicle/Plate Number",
+		"MessageAR": "رقم المركبة غير صحيح"
+	},
+	{
+		"Code": 109,
+		"Message": "Invalid GCC Country Code",
+		"MessageAR": "كود البلد غير صحيح"
+	},
+	{
+		"Code": 110,
+		"Message": "Information: Person Indicars not present",
+		"MessageAR": ""
+	},
+	{
+		"Code": 111,
+		"Message": "Invalid Person Type",
+		"MessageAR": "نوع الشخص غير صحيح"
+	},
+	{
+		"Code": 998,
+		"Message": "Invalid Command",
+		"MessageAR": "حدث خطأ"
+	},
+	{
+		"Code": 112,
+		"Message": "Information: Indicar Details not present",
+		"MessageAR": ""
+	},
+	{
+		"Code": 113,
+		"Message": "Invalid Category Name",
+		"MessageAR": "النوع غير صحيح"
+	},
+	{
+		"Code": 114,
+		"Message": "Information: No Vehicles found with the Plate Number",
+		"MessageAR": "لا توجد مركبة تحمل هذه الأرقام"
+	},
+	{
+		"Code": 115,
+		"Message": "Vehicle Identification Number invalid",
+		"MessageAR": "رقم قاعدة المركبة غير صحيح"
+	},
+	{
+		"Code": 116,
+		"Message": "Information: Vehicle Indicars not present",
+		"MessageAR": ""
+	},
+	{
+		"Code": 117,
+		"Message": "Information: Vehicle not wanted by Interpol",
+		"MessageAR": "المركبة مطلوبة من الإنتربول"
+	},
+	{
+		"Code": 118,
+		"Message": "Information: Insurance not Expired",
+		"MessageAR": ""
+	},
+	{
+		"Code": 119,
+		"Message": "Information: Arrest Order not found",
+		"MessageAR": ""
+	},
+	{
+		"Code": 120,
+		"Message": "Information: This Vehicle is not Slen",
+		"MessageAR": ""
+	},
+	{
+		"Code": 121,
+		"Message": "Information: This Vehicle is not Wanted",
+		"MessageAR": ""
+	},
+	{
+		"Code": 122,
+		"Message": "Information: Impound Details not present",
+		"MessageAR": ""
+	},
+	{
+		"Code": 123,
+		"Message": "Mandary Fields not provided",
+		"MessageAR": "ادخل بيانات المطلوبة"
+	},
+	{
+		"Code": 124,
+		"Message": "More than 1 Vehicle found for this number",
+		"MessageAR": ""
+	},
+	{
+		"Code": 125,
+		"Message": "MOI User not found",
+		"MessageAR": "الشخص غير موجود"
+	},
+	{
+		"Code": 126,
+		"Message": "User not authorized  use this option",
+		"MessageAR": "ليس لديك صلاحية لأستخدام هذة الخاصية"
+	},
+	{
+		"Code": 127,
+		"Message": "Terminal Id not found",
+		"MessageAR": ""
+	},
+	{
+		"Code": 128,
+		"Message": "Public Organisation not found",
+		"MessageAR": ""
+	},
+	{
+		"Code": 129,
+		"Message": "Department Lookup not found",
+		"MessageAR": ""
+	},
+	{
+		"Code": 130,
+		"Message": "Invalid Execution Region",
+		"MessageAR": ""
+	},
+	{
+		"Code": 131,
+		"Message": "Invalid Violation Document Book Year",
+		"MessageAR": ""
+	},
+	{
+		"Code": 132,
+		"Message": "Invalid Speed or Speed Limit",
+		"MessageAR": ""
+	},
+	{
+		"Code": 133,
+		"Message": "Mandary Fields missing",
+		"MessageAR": ""
+	},
+	{
+		"Code": 134,
+		"Message": "Violar Says required",
+		"MessageAR": ""
+	},
+	{
+		"Code": 135,
+		"Message": "Duplicate Violation Type Code entered",
+		"MessageAR": ""
+	},
+	{
+		"Code": 136,
+		"Message": "MOI Person not found",
+		"MessageAR": ""
+	},
+	{
+		"Code": 137,
+		"Message": "Plate Purpose Code not found",
+		"MessageAR": ""
+	},
+	{
+		"Code": 138,
+		"Message": "Vehicle Plate Number not found",
+		"MessageAR": ""
+	},
+	{
+		"Code": 139,
+		"Message": "Vehicle Owner not found",
+		"MessageAR": ""
+	},
+	{
+		"Code": 140,
+		"Message": "Violation Issuer not found",
+		"MessageAR": ""
+	},
+	{
+		"Code": 141,
+		"Message": "Unused Violation Document Book not found",
+		"MessageAR": ""
+	},
+	{
+		"Code": 142,
+		"Message": "User not authorised  Add 283  286 Violation Types",
+		"MessageAR": ""
+	},
+	{
+		"Code": 143,
+		"Message": "Violation Type not found",
+		"MessageAR": ""
+	},
+	{
+		"Code": 144,
+		"Message": "Driving License is suspended",
+		"MessageAR": ""
+	},
+	{
+		"Code": 145,
+		"Message": "Fixed Penalty Ticket already exists",
+		"MessageAR": ""
+	},
+	{
+		"Code": 146,
+		"Message": "Fixed Penalty Violation already exists",
+		"MessageAR": ""
+	},
+	{
+		"Code": 147,
+		"Message": "Violar Person number not found",
+		"MessageAR": ""
+	},
+	{
+		"Code": 148,
+		"Message": "Violation Ticket error",
+		"MessageAR": ""
+	},
+	{
+		"Code": 149,
+		"Message": "Violation Ticket Log error",
+		"MessageAR": ""
+	},
+	{
+		"Code": 150,
+		"Message": "Violation Stats error",
+		"MessageAR": ""
+	},
+	{
+		"Code": 151,
+		"Message": "Violation Type Lines not provided",
+		"MessageAR": ""
+	},
+	{
+		"Code": 152,
+		"Message": "Invalid System User ID",
+		"MessageAR": ""
+	},
+	{
+		"Code": 153,
+		"Message": "Invalid Vehicle Type Code",
+		"MessageAR": ""
+	},
+	{
+		"Code": 154,
+		"Message": "Invalid Vehicle Owner Id",
+		"MessageAR": ""
+	},
+	{
+		"Code": 155,
+		"Message": "Invalid Interpol Vehicle Id",
+		"MessageAR": ""
+	},
+	{
+		"Code": 156,
+		"Message": "Invalid Plate Characters entered",
+		"MessageAR": "احرف لوحة المركبة غير صحيحة"
+	},
+	{
+		"Code": 158,
+		"Message": "No GCC Vehicle Found/Currently Inside Kuwait with the given Criteria",
+		"MessageAR": "لا توجد مركبة خليجية داخل الكويت تحمل هذه البيانات "
+	},
+	{
+		"Code": 2,
+		"Message": "More Violations exist for this Person. Displaying only first 40",
+		"MessageAR": "يوجد مخالفات اخرى يعرض أول 40 مخالفة"
+	},
+	{
+		"Code": 3,
+		"Message": "Person does not have any Violations",
+		"MessageAR": "لا توجد مخالفات"
+	},
+	{
+		"Code": 4,
+		"Message": "Person not found in MOI",
+		"MessageAR": "الرقم غير صحيح"
+	},
+	{
+		"Code": 2,
+		"Message": "VIOLATIONS RETRIEVED SUCCESSFULLY. BUT MORE VIOLATIONS EXIST",
+		"MessageAR": "يوجد مخالفات اخرى"
+	},
+	{
+		"Code": 3,
+		"Message": "PLATE NUMBER MUST BE PROVIDED",
+		"MessageAR": "ادخل رقم المركبة"
+	},
+	{
+		"Code": 4,
+		"Message": "PLATE CHARACTERS MUST BE PROVIDED",
+		"MessageAR": "ادخل احرف اللوحة"
+	},
+	{
+		"Code": 5,
+		"Message": "VIOLATIONS DO NOT EXIST ON THIS VEHICLE",
+		"MessageAR": "لا توجد مخالفات"
+	},
+	{
+		"Code": 7,
+		"Message": "ENTER ONLY ENGLISH AND VALID PLATE CHARACTERS",
+		"MessageAR": "ادخل احرف اللوحه بالحروف الإنجليزية فقط"
+	},
+	{
+		"Code": 8,
+		"Message": "INVALID PLATE CHARACTERS",
+		"MessageAR": "احرف اللوحة غير صحيحة"
+	},
+	{
+		"Code": 1,
+		"Message": "Violations retrieved successfully",
+		"MessageAR": ""
+	},
+	{
+		"Code": 2,
+		"Message": "More Violations exist for this Company. Displaying only first 40",
+		"MessageAR": "يوجد مخالفات اخرى يعرض أول 40 مخالفة"
+	},
+	{
+		"Code": 3,
+		"Message": "Company does not have any Violations",
+		"MessageAR": "لا توجد مخالفات"
+	},
+	{
+		"Code": 4,
+		"Message": "Company Number not found in MOI",
+		"MessageAR": "الرقم غير صحيح"
+	},
+	{
+		"Code": 10,
+		"Message": "Invalid request Month value",
+		"MessageAR": "تأكد من الشهر"
+	},
+	{
+		"Code": 11,
+		"Message": "Request Year should be on/after 2007 and Current Year",
+		"MessageAR": "تأكد من السنة"
+	},
+	{
+		"Code": 2,
+		"Message": "No Valid Plate Purpose Types found",
+		"MessageAR": "خطأ في رقم اللوحة"
+	},
+	{
+		"Code": 3,
+		"Message": "More Plate Purpose Types found",
+		"MessageAR": ""
+	},
+	{
+		"Code": 4,
+		"Message": "Invalid Command",
+		"MessageAR": "حدث خطأ"
+	},
+	{
+		"Code": 2,
+		"Message": "No Violations found for this Plate",
+		"MessageAR": "لا توجد مخالفات على المركبة"
+	},
+	{
+		"Code": 4,
+		"Message": "Invalid Plate Purpose Type",
+		"MessageAR": "خطأ في رقم اللوحة"
+	},
+	{
+		"Code": 5,
+		"Message": "Plate Number must be provided",
+		"MessageAR": "يجب ادخال رقم اللوحة"
+	},
+	{
+		"Code": 6,
+		"Message": "Invalid Plate Identifier",
+		"MessageAR": "الرقم الإداري غير صحيح"
+	},
+	{
+		"Code": 7,
+		"Message": "Invalid Plate Identifier",
+		"MessageAR": "تفاصيل اللوحة غير صحيحة"
+	},
+	{
+		"Code": 7,
+		"Message": "Invalid Plate Identifier",
+		"MessageAR": "تفاصيل اللوحة غير صحيحة"
+	},
+	{
+		"Code": 3,
+		"Message": "Public Org does not have any Violations",
+		"MessageAR": "لا توجد مخالفات"
+	},
+	{
+		"Code": 4,
+		"Message": "Public Org Number not found in MOI",
+		"MessageAR": "الرقم غير صحيح"
+	},
+	{
+		"Code": 5,
+		"Message": "Public Org is Exempted as it has more Vehicles",
+		"MessageAR": "لا توجد مركبات لهذه االجهة الحكومية"
+	},
+	{
+		"Code": 10,
+		"Message": "Invalid request Month value",
+		"MessageAR": "تأكد من الشهر"
+	},
+	{
+		"Code": 11,
+		"Message": "Request Year should be on/after 2003  and Current Year",
+		"MessageAR": "تأكد من السنة"
+	},
+	{
+		"Code": 15,
+		"Message": "Requested Date cannot be Future dated",
+		"MessageAR": "تأكد من التاريخ"
+	},
+	{
+		"Code": 4,
+		"Message": "Violation Document not found",
+		"MessageAR": "لا توجد مخالفات"
+	}
+]

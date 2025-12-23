@@ -1,0 +1,53 @@
+<div class="SearchListdiv m-auto  ">
+  <span *ngFor="let kVehicleDetail of gccVehicles | searchFilter:filterTerm; let last = last ;let _first= first"
+    [class.last-item]="last">
+    <ion-card class="card rounded mx-1" [class]="_first?'mt-0 mb-4':'my-4'"
+      (click)="getVehicleIndicatorForForeigner(kVehicleDetail)"
+      *ngFor="let kVehicleDetail of gccVehicles | searchFilter:filterTerm;">
+      <ion-row class="rowlabel"
+        *ngIf='kVehicleDetail?.ExportGrpGdc2moiMovementInformation?.PlateCharacters || kVehicleDetail?.ExportGrpGdc2moiMovementInformation?.PlateNumber'>
+        <ion-col class=" p-0 m-0">
+          <ion-label class="label-title fontSemiBold ">رقم اللوحة</ion-label>
+        </ion-col>
+      </ion-row>
+      <ion-row class="rowValue"
+        *ngIf='kVehicleDetail?.ExportGrpGdc2moiMovementInformation?.PlateCharacters || kVehicleDetail?.ExportGrpGdc2moiMovementInformation?.PlateNumber'>
+        <ion-col size="12" class=" p-0 m-0">
+          <ion-label class="label-value fontBold ">
+            {{kVehicleDetail?.ExportGrpGdc2moiMovementInformation?.PlateNumber}} -
+            {{kVehicleDetail?.ExportGrpGdc2moiMovementInformation?.PlateCharacters}}
+          </ion-label>
+        </ion-col>
+      </ion-row>
+      <ion-row class="rowlabel" *ngIf='kVehicleDetail?.ExportGrpGdc2moiCountry?.CustomsText'>
+        <ion-col class=" p-0 m-0">
+          <ion-label class="label-title fontSemiBold ">الدولة</ion-label>
+        </ion-col>
+      </ion-row>
+      <ion-row class="rowValue" *ngIf='kVehicleDetail?.ExportGrpGdc2moiCountry?.CustomsText'>
+        <ion-col size="12" class=" p-0 m-0">
+          <ion-label class="label-value fontBold ">{{kVehicleDetail?.ExportGrpGdc2moiCountry?.CustomsText}}
+          </ion-label>
+        </ion-col>
+      </ion-row>
+
+      <ion-row class="rowlabel"
+        *ngIf='kVehicleDetail?.ExportGrpGdc2moiMake?.CustomsText || kVehicleDetail?.ExportGrpGdc2moiMovementInformation?.Model '>
+        <ion-col class=" p-0 m-0">
+          <ion-label class="label-title fontSemiBold "> المركبة</ion-label>
+        </ion-col>
+      </ion-row>
+      <ion-row class="rowValue"
+        *ngIf='kVehicleDetail?.ExportGrpGdc2moiMake?.CustomsText || kVehicleDetail?.ExportGrpGdc2moiMovementInformation?.Model '>
+        <ion-col size="12" class=" p-0 m-0">
+          <ion-label class="label-value fontBold ">
+            {{kVehicleDetail?.ExportGrpGdc2moiMake?.CustomsText}}
+            {{kVehicleDetail?.ExportGrpGdc2moiMovementInformation?.Model}} &nbsp;
+            {{kVehicleDetail?.ExportGrpGdc2moiMovementInformation?.YearOfManufacture}} &nbsp;
+            {{kVehicleDetail?.ExportGrpGdc2moiColor?.CustomsText}} </ion-label>
+        </ion-col>
+      </ion-row>
+    </ion-card>
+
+  </span>
+</div>

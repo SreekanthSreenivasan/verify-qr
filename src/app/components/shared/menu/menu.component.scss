@@ -1,0 +1,182 @@
+ion-header {
+    background-color: transparent !important;
+}
+
+.dashboard-icon {
+    margin-left: 1rem !important;
+}
+
+.exitDiv {
+    background-color: var(--input-background) !important;
+    border-radius: 100% !important;
+    height: 30px !important;
+    width: 30px !important;
+}
+
+.img-div {
+    width: 80px !important;
+    height: 80px !important;
+}
+
+.btn {
+    height: 50px !important;
+    margin: 0 auto !important;
+    width: 90%;
+    font-size: 1.9vh !important; //after new font
+    padding: 0 !important;
+}
+
+
+.btn-row {
+    min-height: 63px !important;
+}
+
+.vlabel {
+    font-size: 18px !important; //after new font
+    color: var(--menuLbl) !important;
+    margin-top: auto !important;
+    margin-bottom: auto !important;
+
+}
+
+.menu-icon {
+    width: 30px;
+    height: 30px;
+    background-color: var(--menu-icon-bg) !important;
+    text-align: center;
+    align-items: center;
+    display: grid;
+    color: #868C9E !important;
+    margin: auto;
+
+    i {
+        padding-top: 0.3rem !important;
+    }
+}
+
+.user-photo {
+    border: 0.5px solid var(--phoenix-border-color);
+    margin: auto !important;
+    height: 55px !important;
+    width: 55px !important;
+    object-fit: cover !important;
+}
+
+.photoDiv {
+    border-radius: 100%;
+    // border: 1px solid var(--phoenix-border-color);
+    align-items: center;
+    display: grid;
+    width: 60px !important;
+    height: 60px !important;
+    margin: auto;
+}
+
+.personNumber {
+    color: #868C9E;
+    font-size: 16px; //after new font
+    font-weight: 500;
+
+}
+
+.personName {
+    color: var(--menuLbl);
+    text-align: right;
+    font-size: 19px; //after new font
+}
+
+.person-info-col {
+    padding: 4px 0 !important;
+    text-align: center;
+}
+
+.bi {
+    color: #868c9e !important;
+}
+
+.sign-out-btn {
+    background-color: var(--signoutBtn) !important;
+    color: #FFFFFF !important;
+    border: none !important;
+    border-radius: 15px !important;
+
+    .bi {
+        margin: 0.5rem 0px 0px 0.5rem;
+        font-size: 20px !important;
+        color: var(--phoenix-btn-color);
+    }
+}
+
+.btn-primary {
+    background-color: var(--notificationBlue) !important;
+    color: var(--phoenix-btn-color);
+    border-radius: 15px !important;
+
+    .bi {
+        margin: 0.5rem 0px 0px 0.5rem;
+        font-size: 20px !important;
+        color: var(--phoenix-btn-color);
+
+    }
+}
+
+.detailsDiv {
+    border: 0.5px solid var(--phoenix-border-color) !important;
+    // min-height: 85px !important;
+    border-radius: 6px !important;
+    width: 90%;
+    margin: auto;
+
+}
+
+.menuRow {
+    height: 50px;
+    display: flex;
+    padding: 0rem;
+    margin: 0rem auto .8rem;
+    background-color: var(--input-background) !important;
+    border-radius: 15px !important;
+
+    ion-col {
+        margin: 0 !important;
+        padding: 0 !important;
+        align-items: center;
+        display: flex;
+    }
+
+    .dashboard-icon {
+        margin-right: 1rem !important;
+    }
+}
+
+
+.prfl-card {
+    background: var(--siginBackground) !important;
+    color: #FFFFFF;
+    border-radius: 25px !important;
+    margin: auto;
+}
+
+.user-id {
+    line-height: 1;
+    width: 100%;
+    text-align: center;
+    border-bottom: .5px solid var(--prfl-btm) !important;
+    padding-bottom: 1vh;
+}
+
+@media screen and (max-width: 420px) and (max-height: 920px) {
+    .popover-content {
+        max-height: 55vh !important;
+        /* Limit the content height */
+        overflow-y: scroll !important;
+        /* Enable scrolling for overflowing content */
+    }
+}
+
+.label-value {
+    font-size: 20px !important;
+    color: var(--menuLbl) !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}

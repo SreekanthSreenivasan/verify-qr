@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "213850345427",
+    "project_id": "rased2024-ce9a0",
+    "storage_bucket": "rased2024-ce9a0.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:213850345427:android:663c3eec551bac4e556926",
+        "android_client_info": {
+          "package_name": "com.interior.rased"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwMF3QtdVqhbv-BwSU8jcy32qsPQRK9Ck"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,18 @@
+.confirmationResultCard {
+    border: 0.5px solid var(--phoenix-border-color) !important;
+    width: 90% !important;
+    box-shadow: none;
+    margin: 1rem auto !important;
+    padding: 2.5rem 1rem 1rem;
+    border-radius: 12px !important;
+}
+
+.confirmationDetailsCard {
+    background-color: transparent !important;
+    border: 0.5px solid var(--phoenix-border-color) !important;
+}
+
+.greenlabel {
+    font-size: 20px !important; //after new font
+    color: var(--phoenix-green);
+}

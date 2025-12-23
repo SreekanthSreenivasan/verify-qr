@@ -1,0 +1,30 @@
+
+
+swiper-container {
+    width: 100%;
+    height: 66vh !important;
+    --swiper-pagination-bullet-inactive-color: #68686a !important;
+    --swiper-pagination-bottom : 0 !important;
+}
+
+swiper-slide {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    text-align: center;
+}
+
+swiper-container::part(button-next) {
+    display: none !important;
+}
+
+swiper-container::part(button-prev) {
+    display: none !important;
+}
+
+.slide-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

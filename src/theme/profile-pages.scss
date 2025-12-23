@@ -1,0 +1,366 @@
+app-header {
+    height: 10% !important;
+}
+
+.person-photo {
+    margin: auto !important;
+    height: 100px; //12vh;
+    width: 100px; //12vh;
+    object-fit: cover !important;
+}
+
+.perant-img-div {
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+}
+
+.img-div {
+    display: flex;
+    justify-content: center;
+    height: 175px !important;
+    align-items: center;
+    width: 175px !important;
+    margin-top: 3vh;
+    background: var(--profile-CircleImg) !important;
+    background-position: center !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+}
+
+// .person-photo {
+//     margin: auto !important;
+//     height: 100%;
+//     width: 100%;
+//     object-fit: cover !important;
+// }
+.details-card,
+.vehicle-details-card,
+.owner-details-card {
+    border-radius: 25px;
+    margin: 16px auto 35px !important;
+    width: 90% !important;
+    border: 0.5px solid var(--acc-item-border) !important;
+}
+
+.details-card {
+    background: var(--card-details-bg) !important;
+}
+
+.vehicle-details-card {
+    background: var(--vehicle-details-CircleImg), var(--vehicle-details-bg) !important;
+    padding: 1vh 0 1vh 0 !important;
+    background-repeat: no-repeat !important;
+    // background-position: center !important;
+    background-size: 15vh 29vh, cover !important;
+    min-height: 23vh;
+}
+
+.owner-details-card {
+    background-size: 45% 107%, cover !important;
+}
+
+.detailsLabel {
+    display: grid !important;
+    background: var(--sub-details-bg);
+
+    ion-label {
+        color: white; //var(--accordion-label);
+        margin-bottom: 1px !important;
+    }
+
+    img {
+        filter: brightness(0) saturate(100%) invert(100%) sepia(100%) saturate(0%) hue-rotate(288deg) brightness(102%) contrast(102%) !important;
+        width: 3vh !important;
+        height: auto !important;
+    }
+}
+
+.icons_row {
+    img {
+        filter: brightness(0) saturate(100%) invert(100%) sepia(100%) saturate(0%) hue-rotate(288deg) brightness(102%) contrast(102%) !important;
+        width: 3vh !important;
+        height: auto !important;
+    }
+}
+
+
+
+.personNumber {
+    color: white !important; // var(--person-Number) !important;
+    font-size: 2.5vh !important; //after new font
+    letter-spacing: 4px !important;
+
+}
+
+.plateNumber {
+    color: white !important; // var(--person-Number) !important;
+    font-size: 2.5vh !important; //after new font
+}
+
+.details-div {
+    border-radius: 6px;
+
+    margin: auto !important;
+    padding: 1rem;
+    display: grid;
+    width: 90% !important;
+    border: 1px solid var(--profile-border-light-color);
+
+    ion-label {
+        color: var(--profile-labelColor);
+    }
+}
+
+.addressIcon {
+    position: absolute;
+    left: 8%;
+}
+
+.circle-bgImg {
+    background: var(--profile-CircleImg) no-repeat;
+    background-position: 50% 30%;
+    height: 400px;
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-30%);
+    background-size: 420px 400px;
+}
+
+@media(min-width: 420px) {
+    .circle-bgImg {
+        background-size: cover
+    }
+}
+
+.actions-div {
+    position: absolute;
+    bottom: 7% !important;
+    width: 100% !important;
+}
+
+
+.icons_row {
+    width: 100% !important;
+    margin: auto !important;
+    border-top: 0.5px solid var(--border-details) !important;
+}
+
+.icon_vehicle_row {
+    width: 100% !important;
+    margin: auto !important;
+
+    img {
+        filter: brightness(0) saturate(100%) invert(100%) sepia(100%) saturate(0%) hue-rotate(288deg) brightness(102%) contrast(102%) !important;
+    }
+}
+
+.icon-div {
+    height: 100% !important;
+    align-items: center !important;
+}
+
+
+.details-icon-label {
+    color: var(--accordion-label) !important;
+}
+
+.REDlabel,
+.Rlabel {
+    color: var(--phoenix-danger-dark) !important;
+}
+
+.YELLOWlabel,
+.Ylabel {
+    color: var(--YellowLable) !important
+}
+
+.successLabel {
+    color: var(--phoenix-success-dark) !important;
+}
+
+.BLUElabel {
+    color: var(--phoenix-primary-dark) !important;
+}
+
+.BLUETitle {
+    background-color: var(--phoenix-primary-bg-subtle) !important;
+    border-radius: 500px !important;
+    border: 0.5px solid var(--phoenix-primary-border-subtle) !important;
+
+    width: fit-content !important;
+    padding: 0.3rem .5rem .5rem !important;
+    height: 30px !important;
+    display: flex !important;
+    text-align: center !important;
+    align-items: center !important;
+
+    ion-label {
+        color: var(--phoenix-primary-dark) !important;
+        margin: 0 auto !important;
+        font-size: 16px !important; //after new font
+    }
+}
+
+.REDTitle,
+.RTitle {
+    background-color: var(--phoenix-danger-bg-subtle) !important;
+    border-radius: 500px !important;
+    border: 0.5px solid var(--phoenix-danger-border-subtle) !important;
+
+    width: fit-content !important;
+    padding: 0.3rem .5rem .5rem !important;
+    height: 30px !important;
+    display: flex !important;
+    text-align: center !important;
+    align-items: center !important;
+
+    ion-label {
+        color: var(--phoenix-danger-dark) !important;
+        margin: 0 auto !important;
+        font-size: 16px !important; //after new font
+    }
+}
+
+.YELLOWTitle,
+.YTitle {
+    background-color: var(--phoenix-warning-bg-subtle) !important;
+    border-radius: 500px !important;
+    border: 0.5px solid var(--phoenix-warning-border-subtle) !important;
+    width: fit-content !important;
+    padding: 0.3rem .5rem .5rem !important;
+    height: 30px !important;
+    display: flex !important;
+    text-align: center !important;
+    align-items: center !important;
+
+    ion-label {
+        color: var(--YellowLable) !important;
+        margin: 0 auto !important;
+        font-size: 16px !important; //after new font
+    }
+}
+
+@media screen and (min-height: 800px) {
+    .titleMargin-b {
+        margin-bottom: 1rem !important;
+    }
+}
+
+// ion-modal {
+//     &::part(content) {
+//         top: 40%;
+
+//     }
+
+// }
+
+.indicator-modal {
+    &::part(content) {
+        top: 10%;
+
+    }
+}
+
+ion-popover {
+    --height: 375px !important;
+}
+
+ion-footer {
+    background: var(--footerBg) !important;
+    border-radius: 12px !important;
+    height: 65px !important;
+    width: 95% !important;
+    margin: auto !important;
+
+    .btn {
+        height: 50px !important;
+    }
+
+    .btn-outline-primary {
+        background-color: transparent !important;
+        color: var(--accedentbtnLbl) !important;
+    }
+}
+
+.accord-card {
+    box-shadow: none !important;
+    border-radius: 15px !important;
+    width: 90% !important;
+    margin: auto auto 16px !important;
+    background: var(--phoenix-card-details-bg) !important;
+    border: .5px solid var(--acc-item-border) !important;
+
+    .indicatorItem {
+        background-color: transparent !important;
+        height: 50px !important;
+
+        ion-label {
+            font-size: 2.3vh !important; //after new font
+        }
+    }
+}
+
+
+.actionsDiv {
+    display: flex !important;
+    width: 400px !important;
+
+}
+
+.actionbtn {
+    width: 100% !important;
+    padding: 0.5px;
+    border: none !important;
+    border-radius: 10px !important;
+    // border: 0.5px solid var(--acc-item-border) !important;
+}
+
+.scroll-container {
+    width: 100%;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+.scroll-content {
+    display: inline-block;
+}
+
+.item {
+    display: inline-block;
+    margin: 10px;
+}
+
+.header_label {
+    color: #868C9E !important;
+
+}
+
+.header_row {
+    width: 100% !important;
+    margin: auto !important;
+    align-items: center !important;
+    border-bottom: 0.5px solid var(--border-details) !important;
+}
+
+
+.vehicle_header_row {
+    width: 100% !important;
+    align-items: center !important;
+    border-bottom: 0.5px solid var(--vehicle-bottom-border) !important;
+}
+
+.label-value,
+.label-title {
+    font-size: 20px !important; //after new font;
+}
+
+.personName {
+    font-size: 2.5vh !important; //after new font
+    color: white !important;
+}
+
+.border-btm {
+    border-bottom: 0.5px solid var(--vehicle-bottom-border) !important;
+}

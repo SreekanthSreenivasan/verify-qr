@@ -1,0 +1,31 @@
+<ion-header class="rasedHeader w-100" [class]="profilePage?'profileHeader':''">
+  <div class="row">
+    <div class="col-2 text-center back-col" (click)="goback()" *ngIf="!hideBack">
+      <img src="../../../../assets/img/icons_images/back.svg" width="10"
+        style="margin-right: 16px !important; margin-top: 0.25rem !important;">
+    </div>
+    <div class="col-2 text-center back-col" (click)="goTo('/notifications')" *ngIf="hideBack">
+      <img id="profilePagelogo" class="me-6" src='../../../assets/img/notification-new.svg' width="20" alt=""
+        style="margin-top: 0.25rem !important;">
+      <!-- <i class="bi bi-bell m-auto" style="font-size: 20px !important; margin-right: 16px !important;"></i> -->
+    </div>
+    <div class="col-8  text-center p-0  d-flex align-items-center">
+      <!-- [class]="listCount? 'f-17' : 'f-18'" -->
+      <label class="m-auto fontBold  d-flex align-items-center f-18"> {{pageTitle}}
+        <!-- <span class="badge mb-3 badge-phoenix fontBold badge-phoenix-primary rounded-pill fs-22-vh ms-2" *ngIf="listCount">
+          <span class="badge-label m-auto">{{listCount}}</span>
+        </span> -->
+        <span class="fontBold list ms-2" *ngIf="listCount">{{listCount}} </span>
+      </label>
+
+    </div>
+
+    <div class="col-2 text-center p-0 d-flex align-items-center" (click)="isMenuOpen = true">
+      <img id="logoOnboard" class="mx-2" src='../../../assets/Rased-Log-small.svg' width="25" alt="">
+    </div>
+  </div>
+</ion-header>
+
+<ion-popover alignment="center" [isOpen]="isMenuOpen" (didDismiss)="isMenuOpen = false" class="popover-menu">
+  <app-menu></app-menu>
+</ion-popover>

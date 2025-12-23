@@ -1,0 +1,10 @@
+@import "/src/theme/profile-pages.scss";
+
+.details-card {
+    border-radius: 12px;
+    margin: 16px auto auto !important;
+    display: grid !important;
+    width: 95% !important;
+    border: 0.5px solid var(--acc-item-border) !important;
+    background-color: var(--phoenix-card-details-bg) !important;
+}

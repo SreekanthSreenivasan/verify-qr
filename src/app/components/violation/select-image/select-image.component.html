@@ -1,0 +1,42 @@
+<div style="min-height: 200px">
+	<ion-row class="m-auto">
+		<ion-label class="fontBold title-label">
+			صور المخالفة
+		</ion-label>
+	</ion-row>
+	<ion-card class="violationCard card rounded d-flex">
+		<ion-row class="m-0 p-0">
+			<ion-col size="6" class="m-0 p-0">
+				<ion-card class="imgViolationCard card rounded " (click)="selectImage()"
+					*ngIf="selectedImages[0] ==null">
+					<i class="bi bi-plus-circle m-auto fs-6"></i>
+				</ion-card>
+				<ion-card class="imgViolationCard card rounded " *ngIf="selectedImages[0] !=null">
+					<img class="violation-img" #secondImg [src]="selectedImages[0]" />
+				</ion-card>
+				<i class="bi bi-dash-circle-fill fs-7 deleteIcon" *ngIf="selectedImages[0]!=null"
+					(click)="deleteImage(selectedImages[0])"></i>
+
+			</ion-col>
+			<ion-col size="6" class="m-0 p-0">
+				<ion-card class="imgViolationCard card rounded " (click)="selectImage()"
+					*ngIf="selectedImages[1] ==null">
+					<i class="bi bi-plus-circle m-auto fs-6"></i>
+				</ion-card>
+				<ion-card class="imgViolationCard card rounded " *ngIf="selectedImages[1] !=null">
+					<img class="violation-img" #secondImg [src]="selectedImages[1]" />
+				</ion-card>
+				<i class="bi bi-dash-circle-fill fs-7 deleteIcon" *ngIf="selectedImages[1] !=null"
+					(click)="deleteImage(selectedImages[1])"></i>
+
+			</ion-col>
+		</ion-row>
+
+	</ion-card>
+	<ion-row *ngIf="img_validation">
+		<ion-label class=" w-100 my-1  mx-3 errorFeedback">
+			تنبيه.. يجب إضافة صورة لإثبات المخالفة
+		</ion-label>
+	</ion-row>
+
+</div>

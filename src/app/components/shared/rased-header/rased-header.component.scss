@@ -1,0 +1,41 @@
+ion-popover {
+    --width: 100% !important;
+    --min-height: 100vh !important;
+    --box-shadow: none !important;
+
+    &::part(content) {
+        --background: var(--phoenix-body-bg) !important;
+    }
+}
+
+
+
+.back-col {
+    font-size: 1rem !important;
+    padding: 0 !important;
+}
+
+.white-filter {
+    filter: brightness(0) saturate(100%) invert(100%) sepia(100%) saturate(1%) hue-rotate(208deg) brightness(102%) contrast(102%) !important;
+}
+
+.badge-label {
+    display: unset !important;
+}
+
+.badge {
+    // height: 23px !important;
+    border: none !important;
+}
+
+.badge-phoenix-primary {
+    --phoenix-badge-bg: transparent !important;
+    --phoenix-badge-color: var(--phoenix-primary-dark);
+    --phoenix-badge-border-color: var(--formBorderColor);
+}
+
+.list {
+    color: var(--phoenix-primary-dark) !important;
+    font-size: 20px !important;
+    margin-right: 1rem !important;
+}

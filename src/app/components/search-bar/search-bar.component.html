@@ -1,0 +1,10 @@
+<ion-row class="search-row pt-0 navbar-top">
+  <div class="input-group search-group my-3">
+    <input class="form-control" [placeholder]="placeholderTitle" [(ngModel)]="filterTerm" (keyup)="valueChanged()"
+      animated>
+    <span class="input-group-text p-0" id="basic-addon2"
+      style="padding-left: 4px !important; padding-right: 0.5rem !important;">
+      <i class="bi bi-x-circle cross" *ngIf="filterTerm!=''" (click)="resetValue()"></i>
+      <img src="../../../assets/img/icons/search-icon.svg" class="searchImg"></span>
+  </div>
+</ion-row>

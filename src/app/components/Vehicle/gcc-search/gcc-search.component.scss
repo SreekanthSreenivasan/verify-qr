@@ -1,0 +1,13 @@
+// ion-modal {
+//     &::part(content) {
+//         top: 10%;
+
+//     }
+
+// }
+
+.TypeModalPopup {
+    &::part(content) {
+        top: 50%;
+    }
+}

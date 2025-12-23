@@ -1,0 +1,44 @@
+.main-card {
+    width: 90% !important;
+    margin: auto !important;
+}
+
+.navRow {
+    height: 56px !important;
+    width: 100% !important;
+    margin: auto;
+    border-bottom: 1px solid var(--acc-item-border) !important;
+}
+
+a {
+    border: none !important;
+    color: var(--phoenix-primary-dark) !important;
+    font-size: 16px !important;
+    height: 50px !important;
+    padding-top: 1rem !important;
+
+}
+
+.nav-link.active {
+    .underline {
+        display: block !important;
+    }
+}
+
+.underline {
+
+    display: none;
+    margin-top: 13px !important;
+    transition: color 0.15s ease-in-out,
+        background-color 0.15s ease-in-out,
+        border-color 0.15s ease-in-out;
+    border-top: 1px solid var(--phoenix-primary-dark) !important;
+    border-radius: 10px;
+    border-bottom: 4px solid var(--phoenix-primary-dark) !important;
+
+}
+
+.cancelBtn {
+    position: absolute !important;
+    left: 0 !important;
+}

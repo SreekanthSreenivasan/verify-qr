@@ -1,0 +1,9 @@
+<div class="image-container" style="text-align: center;">
+  <pinch-zoom [minScale]="1" [auto-zoom-out]="false">
+    <img id="alertImage" class="m-0 p-0 position-relative" src="{{Image}}" alt=""
+      style="max-width: 100%; transition: transform 0.3s;" />
+  </pinch-zoom>
+  <div class="image-actions">
+    <button id="rotateBtn" class="custom-alert-btn" (click)="rotateImg()"><i class="bi bi-arrow-clockwise"></i></button>
+  </div>
+</div>

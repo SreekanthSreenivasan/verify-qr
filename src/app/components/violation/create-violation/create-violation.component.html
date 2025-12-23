@@ -1,0 +1,353 @@
+<div class="overflow-y" style="margin-bottom: 2rem !important;">
+  <form [formGroup]="violationRasedForm">
+    <div class="sectionDiv text-center" *ngIf="violatedVehicle">
+      <ion-card class="violationCard card rounded">
+        <ion-row class="rowlabel m-0 p-0">
+          <ion-label class="label-title fontSemiBold">رقم اللوحة</ion-label>
+        </ion-row>
+        <ion-row class="rowValue m-0 p-0">
+          <ion-label class="label-value fontBold">
+            {{violatedVehicle?.VehicleInfo?.plateNumber}} <span *ngIf=" violatedVehicle?.VehicleInfo?.plateChracter "> -
+              {{violatedVehicle?.VehicleInfo?.plateChracter}}</span>
+            <span *ngIf="violatedVehicle?.VehicleInfo?.ForeignPlateNumber">
+              {{violatedVehicle?.VehicleInfo?.ForeignPlateNumber}}
+              <span *ngIf=" violatedVehicle?.VehicleInfo?.ForeignPlateCharacters "> -
+                {{violatedVehicle?.VehicleInfo?.ForeignPlateCharacters}}</span>
+            </span>
+            &nbsp; {{violatedVehicle?.VehicleInfo?.platePurposeDescription}}</ion-label>
+        </ion-row>
+        <ion-row class="rowlabel m-0 p-0">
+
+          <ion-label class="label-title fontSemiBold ">نوع المركبة</ion-label>
+        </ion-row>
+        <ion-row class="m-0 p-0">
+          <ion-label class="label-value fontBold"> {{violatedVehicle?.VehicleInfo?.vehicleMake}}
+            &nbsp;{{violatedVehicle?.VehicleInfo?.vehicleModel}}
+            &nbsp;{{violatedVehicle?.VehicleInfo?.Color}}
+            @if(violatedVehicle?.VehicleInfo?.MinorColor !=''){ {{" - "+ violatedVehicle?.VehicleInfo?.MinorColor}} }
+            @if(violatedVehicle?.VehicleInfo?.ThirdColor !=''){ {{" - "+ violatedVehicle?.VehicleInfo?.ThirdColor}} }
+            &nbsp;{{violatedVehicle?.VehicleInfo?.yearOfManufacture}}
+          </ion-label>
+        </ion-row>
+      </ion-card>
+      <ion-row class="indicator-row mt-3">
+        <div class="indicator-div" *ngFor="let indicator of violatedVehicle?.VehicleIndicatorList">
+          <ion-label class="fontBold">{{indicator?.ExportGrpMainWorkSet?.SecurityStatus?.trim()}}</ion-label>
+        </div>
+      </ion-row>
+
+    </div>
+    <div class="sectionDiv">
+      <ion-row class="m-auto">
+        <div class="title-div" (click)="openMap()">
+          <i class="bi bi-geo-alt title-icon"></i>
+          <ion-label class="fontBold">
+            تحديد موقع المخالفة </ion-label>
+        </div>
+      </ion-row>
+      <app-map-preview componentName="creation" [selectedLocation]="selectedLocation"
+        *ngIf="selectedLocation !=''"></app-map-preview>
+      <ion-row>
+        <ion-label class=" w-100  mx-3 errorFeedback"
+          *ngIf="isSubmitted && errorControl.PlaceOfViolation.errors?.required">
+          ادخل موقع المخالفة
+        </ion-label>
+        <ion-label class="w-100  mx-3 errorFeedback" *ngIf="errorControl.PlaceOfViolation.errors?.pattern">
+          ادخل بالاحرف العربية والأرقام
+        </ion-label>
+      </ion-row>
+    </div>
+    <div class="sectionDiv">
+      <ion-row class="m-auto">
+        <div class="title-div" (click)="showViolationsModal()">
+          <i class="bi bi-plus-circle title-icon"></i>
+          <ion-label class="fontBold">
+            إضافة التهم
+          </ion-label>
+        </div>
+      </ion-row>
+      <ion-card class="violationCard card rounded" *ngIf="ViolationType_selected?.length >0">
+        <ion-row class="mb-2 " *ngFor="let option of ViolationType_selected ">
+          <ion-col size="1" class="text-center p-0 d-flex">
+            <input class="form-check-input m-auto" type="checkbox" checked (click)="removeViolation(option)" />
+          </ion-col>
+          <ion-col class="py-0 px-2">
+            <ion-label class="label-value fontBold"
+              [style]="option?.ExportGrpViolationTypeViolationType?.Code == 118 && this.violatedVehicle?.VehicleInfo?.Disabled_parking_permit?'color:var(--phoenix-form-invalid-border-color)':''"
+              text-wrap>{{option?.ExportGrpViolationTypeViolationType?.ArabicDescription}}</ion-label>
+          </ion-col>
+        </ion-row>
+
+      </ion-card>
+      <ion-row class="m-3" *ngIf="this.violatedVehicle?.VehicleInfo?.Disabled_parking_permit">
+        <ion-label class=" w-100  mx-3 errorFeedback">
+          مالك المركبة لديه تصريح فعال للوقوف في الأماكن المخصصة للمعاقين
+        </ion-label>
+      </ion-row>
+      <ion-row *ngIf="isSubmitted && errorControl.ViolationsList.errors?.required">
+        <ion-label class=" w-100  mx-3 errorFeedback">
+          اختار التهم
+        </ion-label>
+      </ion-row>
+      <span *ngIf="violatedVehicle && (this.violation_OverSpeed != null ||
+      this.violation_OverSpeed != undefined)">
+        <ion-row class="form-group mx-3 px-2 mt-3">
+          <ion-label class="label-value fontBold">تحديد السرعة</ion-label>
+        </ion-row>
+        <ion-row class="form-group mx-3">
+          <ion-col size="4" class="px-0">
+            <div class="form-floating w-100 m-0">
+              <input dir="ltr" class="form-control  fontBold Speedinput" type="tel" (change)="SpeedChanges()"
+                formControlName="VehicleSpeed" autocomplete="off" aria-label="VehicleSpeed"
+                aria-describedby="basic-addon1" placeholder="سرعة المركبة" maxlength="3">
+              <label class="fontSemiBold">سرعة المركبة</label>
+            </div>
+          </ion-col>
+          <ion-col size="3"></ion-col>
+          <ion-col size="4" class="px-0">
+            <div class="form-floating w-100 m-0">
+              <input dir="ltr" class="form-control  fontBold SpeedLimitinput" type="tel" (change)="SpeedChanges()"
+                formControlName="SpeedLimit" autocomplete="off" aria-label="SpeedLimit" aria-describedby="basic-addon1"
+                placeholder="سرعة الطريق" maxlength="3">
+              <label class="fontSemiBold">سرعة الطريق</label>
+            </div>
+          </ion-col>
+        </ion-row>
+        <ion-row class="form-group mb-3">
+          <div class="text-center w-100 errorFeedback "
+            *ngIf="isSubmitted && errorControl.VehicleSpeed.errors?.required">
+            تأكد من سرعة المركبة
+          </div>
+          <div class="text-center w-100 errorFeedback " *ngIf="isSubmitted && errorControl.SpeedLimit.errors?.required">
+            تأكد من سرعة الطريق
+          </div>
+          <div class="text-center w-100 errorFeedback" *ngIf="speed_Error">
+            تأكد ان سرعة المركبة اكبر من سرعة الطريق
+          </div>
+          <div class="text-center w-100 errorFeedback" *ngIf="(speedLimitationError!='')">
+            {{speedLimitationError}}
+          </div>
+        </ion-row>
+      </span>
+    </div>
+    <div class="sectionDiv">
+      <ion-row class="m-auto">
+        <div class="title-div m-0" (click)="showDatePoppver() ">
+          <i class="bi bi-clock-history title-icon"></i>
+          <ion-label class="fontBold">
+            تحديد وقت سابق
+          </ion-label>
+        </div>
+      </ion-row>
+      <ion-row class="mx-auto mb-2" *ngIf="this.violationRasedForm.controls['DateHappened']?.value !=''">
+        <ion-card class="violationCard card rounded d-flex">
+          <ion-label class="label-value fontBold w-100">
+            {{selectedDate}}
+
+            <span class="fontBold" style="float: inline-end; margin-left: 3rem;">
+              {{selectedTime | timeFormat}}
+            </span>
+          </ion-label>
+          <i class="bi bi-x-circle cross" *ngIf="selectedDate!=''" (click)="clearDate()"></i>
+        </ion-card>
+      </ion-row>
+      <ion-row class=" mb-2 " *ngIf="!violationRasedForm.controls['DateHappened'].valid">
+        <ion-label class="w-100 mx-3 errorFeedback"> تأكد من تاريخ المخالفة</ion-label>
+      </ion-row>
+    </div>
+    <div class="sectionDiv">
+      <ion-row class="m-auto">
+        <ion-label class="fontBold title-label">
+          أقوال المخالف
+        </ion-label>
+      </ion-row>
+      <ion-row class="form-group mx-3">
+        <textarea class="form-control fontBold fs-20 w-90" formControlName="violatorSays" maxlength="65"
+          (change)="filterChar($event)" (keypress)="arabicValidation($event)" counter=true> </textarea>
+      </ion-row>
+      <ion-row class="p-0 mt-0">
+        <ion-col class="mx-3">
+          <ion-label class="input_counter">
+            {{violationRasedForm.controls['violatorSays']?.value?.length}} /65
+          </ion-label>
+        </ion-col>
+      </ion-row>
+    </div>
+    <div class="sectionDiv ">
+      <!-- || GCC_validation -->
+      <app-select-image [img_validation]="evidence_validation " (checkimage)="imageAdded($event)"
+        style="height: 100% !important;"></app-select-image>
+    </div>
+    <div class="sectionDiv" *ngIf="violaterPerson && violaterPerson?.PersonRSAC?.ExportListDls || violatedVehicle">
+      <ion-row class="m-auto" (click)="showAttachments =!showAttachments">
+        <div class="title-div">
+          <i class="bi bi-plus-circle title-icon"></i>
+          <ion-label class="fontBold">
+            السحوبات
+          </ion-label>
+        </div>
+      </ion-row>
+      <ion-card class="violationCard card rounded" *ngIf="showAttachments">
+        <ion-row class="mb-2" *ngIf="violaterPerson && violaterPerson?.PersonRSAC?.ExportListDls">
+          <ion-col size="1" class="d-flex text-center p-0">
+            <input class="form-check-input" type="checkbox" formControlName="DriversLicenseAttachment" value=""
+              (change)="chooseLicType()" />
+          </ion-col>
+          <ion-col class="py-0 px-2">
+            <ion-label class="label-value fontBold">سحب رخصة القيادة
+              &nbsp;
+              <container-element [ngSwitch]="violationRasedForm.controls['selectedlic'].value">
+                <span *ngSwitchCase="'1'">
+                  - &nbsp;
+                  خاصة
+                </span>
+                <span *ngSwitchCase="'2'">
+                  - &nbsp;
+                  عامة
+                </span>
+                <span *ngSwitchCase="'3'">
+                  - &nbsp;
+                  دراجة
+                </span>
+                <span *ngSwitchCase="'4'">
+                  - &nbsp;
+                  انشائية
+                </span>
+                <span *ngSwitchCase="'5'">
+                  - &nbsp;
+                  عسكرية
+                </span>
+                <span *ngSwitchCase="'6'">
+                  - &nbsp;
+                  مؤقتة
+                </span>
+              </container-element>
+            </ion-label>
+          </ion-col>
+        </ion-row>
+        <ion-row class="mb-2" *ngIf="violatedVehicle">
+          <ion-col size="1" class="text-center p-0">
+            <input class="form-check-input" type="checkbox" formControlName="VehicleLicenseAttachment" value="" />
+          </ion-col>
+          <ion-col class="py-0 px-2">
+            <ion-label class="label-value fontBold">سحب رخصة المركبة</ion-label>
+          </ion-col>
+        </ion-row>
+        <ion-row class="mb-2" *ngIf="violatedVehicle">
+          <ion-col size="1" class="text-center p-0">
+            <input class="form-check-input" type="checkbox" formControlName="VehiclePlatesAttachment" value="" />
+          </ion-col>
+          <ion-col class="py-0 px-2">
+            <ion-label class="label-value fontBold">سحب اللوحات</ion-label>
+          </ion-col>
+        </ion-row>
+      </ion-card>
+    </div>
+  </form>
+
+  <ion-row class="text-center mb-3">
+    <ion-col size="6" class="m-auto">
+      <button class="btn btn-primary ml-1 fontBold" type="button"
+        [disabled]="violationRasedForm.invalid && speedLimitationError!='' && speed_Error"
+        (click)="onViolationSubmit()">
+        متابعة
+      </button>
+    </ion-col>
+    <ion-col size="6" class="m-auto">
+      <button class="btn btn-outline-primary me-1 mb-1 fontBold" type="button" (click)="goback()">
+        تراجع
+      </button>
+    </ion-col>
+  </ion-row>
+</div>
+<ion-modal #licTypeModalPopup [initialBreakpoint]="1" [breakpoints]="[0,1]" [isOpen]="licTypeOpen"
+  (willDismiss)="onlicTypeDismiss()">
+
+  <ion-header class="modalheader">
+    <ion-row class="pt-4 px-3 m-0">
+      <ion-col size="10"><ion-label class="modalTitle headerTitle fontBold me-3">اختر نوع الرخصة
+        </ion-label></ion-col>
+      <ion-col size="2" class="text-center">
+
+      </ion-col>
+    </ion-row>
+  </ion-header>
+  <div style="overflow: scroll ;height: 100% ; padding-bottom: 1rem;">
+    <ion-radio-group>
+
+      <ion-row class="" *ngFor="let option of violaterPerson?.PersonRSAC?.ExportListDls?.row;let i = index "
+        lines="none" (click)="licTypeChange(option?.ExportLstDlLicenseType?.Code)">
+        <ion-col size="2" class="d-flex text-center">
+          <ion-radio class="m-auto"
+            [class]="option?.ExportLstDlLicenseType?.Code == selectedRadioLicType ? 'radio-checked' : ''" mode="md"
+            aria-checked="false" [value]="option?.ExportLstDlLicenseType?.Code"
+            [aria-label]="option?.ExportLstDlLicenseType?.ArabicName?.trim()"></ion-radio>
+        </ion-col>
+        <ion-col size="10">
+          <ion-label class="label-value fontBold p-0 w-100">{{
+            option?.ExportLstDlLicenseType?.ArabicName?.trim() }}</ion-label>
+        </ion-col>
+      </ion-row>
+    </ion-radio-group>
+  </div>
+</ion-modal>
+
+<ion-modal #violationModalPopup [initialBreakpoint]="1" [breakpoints]="[0,1]" [isOpen]="isViolationsModalOpen"
+  (willDismiss)="onWillDismiss()">
+
+  <ion-header class="modalheader">
+    <ion-row class="pt-4 px-3 m-0">
+      <ion-col size="10"><ion-label class="modalTitle headerTitle fontBold me-3">اختر المخالفات
+        </ion-label></ion-col>
+      <ion-col size="2" class="text-center">
+        <!-- <i class="modalTitle bi bi-arrow-clockwise fontBold" style="font-size: larger;"
+          (click)="update_ViolationstypeList()"></i> -->
+      </ion-col>
+    </ion-row>
+
+    <app-search-bar [filterTerm]="filterTerm" (filterChanged)="filterChanged($event)"
+      [placeholderTitle]="'بحث في التهم'"></app-search-bar>
+
+  </ion-header>
+  <ion-content>
+    <div style="overflow: scroll ;height: 100% ; padding-bottom: 1rem;">
+      <ion-refresher slot="fixed" (ionRefresh)="refresh_ViolationstypeList($event)">
+        <ion-refresher-content></ion-refresher-content>
+      </ion-refresher>
+      <ion-row (click)="onSelectOption(option)" class="my-2"
+        *ngFor="let option of violation_TypeList | searchFilter:filterTerm ;let i = index " lines="none">
+        <ion-col size="2" class="d-flex text-center">
+          <ion-checkbox class="form-check-input check-input border-0 m-auto" mode="md"
+            [checked]="isOptionSelected(option)" (ionChange)="onCheckboxChange($event,option)"
+            [disabled]="ViolationType_selected.length >= 5 && !isOptionSelected(option)"
+            [aria-label]="option?.ExportGrpViolationTypeViolationType?.ArabicDescription"></ion-checkbox>
+        </ion-col>
+        <ion-col size="10">
+          <ion-label class="label-value fontBold p-0 w-100">{{
+            option?.ExportGrpViolationTypeViolationType?.ArabicDescription }}</ion-label>
+        </ion-col>
+      </ion-row>
+    </div>
+  </ion-content>
+
+</ion-modal>
+
+<ion-popover mode="ios" [isOpen]="showDateRow" (didDismiss)="showDateRow =false">
+  <ion-datetime mode="md" size="cover" #datetime [showDefaultTitle]="true" [showDefaultButtons]="true"
+    locale="ar-KW-u-nu-latn" (ionChange)='changedDate(datetime?.value)' (ionCancel)="showDateRow =false"
+    min="2024-07-01T00:00:00" [max]="today" [time-label]="'الوقت'">
+    <span slot="time-label">الوقت</span>
+    <span slot="title" class="fs-12"> اختار تاريخ ووقت المخالفة</span>
+    <ion-buttons slot="buttons" style="width: 320px;">
+      <ion-button color="primary" class="fontBold fs-14" (click)="datetime.confirm()">تم</ion-button>
+
+      <ion-button color="primary" class="cancelBtn fontBold fs-14" (click)="datetime.cancel()">تراجع</ion-button>
+    </ion-buttons>
+
+  </ion-datetime>
+</ion-popover>
+
+<ion-loading [isOpen]="loading" spinner="none">
+  <div class="spinner-grow text-primary" role="status">
+  </div>
+</ion-loading>

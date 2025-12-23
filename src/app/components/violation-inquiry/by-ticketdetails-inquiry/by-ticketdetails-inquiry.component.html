@@ -1,0 +1,51 @@
+<form [formGroup]="selectedTicket_form" class="m-0 p-0">
+  <ion-row class="form-group my-0">
+    <ion-row class="mt-4 mb-2">
+
+      <div class="form-floating">
+        <input class="form-control  fontBold" type="tel" [class]="isSubmited && BookNumber.invalid ?'invalid':''"
+          formControlName="BookNumber" autocomplete="off" aria-label="BookNumber" aria-describedby="basic-addon1"
+          placeholder="رقم الدفتر">
+        <i class="bi bi-x-circle cross" *ngIf="BookNumber.value && BookNumber.value !=''"
+          (click)="BookNumber.setValue('');"></i>
+        <label class="fontMedium">رقم الدفتر</label>
+      </div>
+    </ion-row>
+    <ion-row class="my-2">
+      <div class="form-floating">
+        <input class="form-control fontBold" type="tel" [class]="isSubmited && BookYear.invalid ?'invalid':''"
+          formControlName="BookYear" autocomplete="off" aria-label="BookYear" readonly="true" (click)="OpenYears()"
+          aria-describedby="basic-addon1" placeholder="السنة">
+        <i class="bi bi-x-circle cross" *ngIf="BookYear.value && BookYear.value !=''"
+          (click)="BookYear.setValue('')"></i>
+        <label class="fontMedium">السنة</label>
+      </div>
+    </ion-row>
+    <ion-row class="my-2">
+      <div class="form-floating">
+        <input class="form-control  fontBold" type="tel" [class]="isSubmited && TicketNumber.invalid ?'invalid':''"
+          formControlName="TicketNumber" autocomplete="off" aria-label="TicketNumber" aria-describedby="basic-addon1"
+          placeholder="رقم المخالفة">
+        <i class="bi bi-x-circle cross" *ngIf="TicketNumber.value && TicketNumber.value !=''"
+          (click)="TicketNumber.setValue('');"></i>
+        <label class="fontMedium">رقم المخالفة</label>
+      </div>
+    </ion-row>
+    <ion-row class="mt-2 mb-3 ">
+      <div class="form-floating">
+        <input class="form-control fontBold" type="tel" formControlName="PublicOrganisationNumber" autocomplete="off"
+          aria-label="PublicOrganisationNumber" aria-describedby="basic-addon1" placeholder="المحافظة">
+        <i class="bi bi-x-circle cross" *ngIf="PublicOrganisationNumber.value && PublicOrganisationNumber.value !=''"
+          (click)="PublicOrganisationNumber.setValue('')"></i>
+        <label class="fontMedium">المحافظة</label>
+      </div>
+    </ion-row>
+    <ion-row class="my-5">
+      <button class="btn btn-submit btn-primary" [disabled]="!selectedTicket_form.valid"
+        (click)="get_Violation_by_ticketNumber()">
+        بحث
+      </button>
+    </ion-row>
+
+  </ion-row>
+</form>

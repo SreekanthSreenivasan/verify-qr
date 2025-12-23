@@ -1,0 +1,18 @@
+<form [formGroup]="vinNoForm" class="m-0 p-0">
+  <ion-row class="form-group">
+    <div class="form-floating" formGroupName="ImportVehicleStaticInformation">
+      <input class="form-control  fontBold" type="text" (keypress)="clsAlphaNoOnly($event)"
+        oninput="this.value = this.value.toUpperCase()" formControlName="VehicleIdentificationNumber" autocomplete="off"
+        aria-label="VehicleIdentificationNumber" aria-describedby="basic-addon1" placeholder="رقم قاعدة المركبة">
+      <label class="fontSemiBold">رقم قاعدة المركبة</label>
+      <i class="bi bi-x-circle cross" *ngIf="VinNumber.value!=''"
+        (click)="VinNumber.setValue(''); isSubmited=false"></i>
+    </div>
+  </ion-row>
+
+  <ion-row class="my-5">
+    <button class="btn btn-submit btn-primary" [disabled]="isSubmited" (click)="onVinSubmit()">
+      بحث
+    </button>
+  </ion-row>
+</form>

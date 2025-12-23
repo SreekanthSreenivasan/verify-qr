@@ -1,0 +1,143 @@
+<ion-header>
+  <ion-card class="card rounded  d-flex my-2 p-2 mx-3">
+    <div class="row">
+      <div class="col-8 m-auto">
+        <ion-row class="text-center">
+          <img src="./assets/img/icons/cal.svg" width="20" />
+          <ion-label class="fontSemiBold fs-14 m-auto pt-1">{{fromDate| date:'yyyy-MM-dd'}} </ion-label>
+          <img src="./assets/img/left-arrow.svg" />
+          <ion-label class="fontSemiBold fs-14 m-auto pt-1"> {{toDate|date:'yyyy-MM-dd'}} </ion-label>
+        </ion-row>
+      </div>
+      <div class="col-4 m-auto text-center d-flex">
+        <div class=" m-auto text-center"> <img class="m-auto" src="./assets/img/icons/statistics.svg" />
+        </div>
+
+        <div class=" m-auto text-center pt-2">
+          <ion-label class="fontBold text-primary fs-24 m-auto">{{total_violationsCount}}</ion-label>
+        </div>
+      </div>
+    </div>
+
+
+  </ion-card>
+  <app-search-bar [filterTerm]="filterTerm" (filterChanged)="filterChanged($event)"
+    [placeholderTitle]="'بحث في الاحصائيات'"></app-search-bar>
+</ion-header>
+<ion-content>
+  <div class="SearchListdiv m-auto" style="margin-bottom: 15rem !important;">
+    <ion-card class="card rounded mx-1 my-4" (click)="showDetails(violationDetail)"
+      *ngFor="let violationDetail of statList | searchFilter:filterTerm; let last = last; let FirstItem = first;let CardIndex=index"
+      [class]="FirstItem? 'mt-0':''">
+      <ion-row>
+        <ion-col class="p-0">
+          <ion-label class="label-title fontBold">
+            <i class="bi bi-clock" style="margin-left: 0.4rem"></i>
+            {{violationDetail?.ExportGrpFixedPenaltyTicket?.DateHappened |dateFormat}} &nbsp;
+            {{violationDetail?.ExportGrpFixedPenaltyTicket?.TimeHappened | timeFormat}}
+          </ion-label>
+        </ion-col>
+        <ion-col class="label-title fontBold" size="1">
+          <img src="assets/img/three-dots.svg" class="w-90">
+        </ion-col>
+      </ion-row>
+      <ion-row class="rowlabel">
+        <ion-label class="label-title fontSemiBold ">رقم المخالفة </ion-label>
+
+      </ion-row>
+      <ion-row class="rowValue">
+        <ion-col size="9" class="m-0 p-0">
+          <ion-label class="label-value-primary fontBold f-18">
+            {{violationDetail?.ExportGrpFixedPenaltyTicket?.TicketNumber}}-{{violationDetail?.ExportGrpViolationDocument?.BookNumber}}-{{violationDetail?.ExportGrpViolationDocument?.BookYear}}-{{violationDetail?.ExportGrpPublicOrganisation?.Number}}
+          </ion-label>
+        </ion-col>
+        <ion-col class="my-0 p-0  ion-text-end">
+          <span class="badge badge-phoenix p-1"
+            [class]="badgeClass(violationDetail?.ExportGrpFixedPenaltyTicket?.Status)">{{violationDetail?.ExportGrpFixedPenaltyTicket?.Status}}</span>
+        </ion-col>
+
+      </ion-row>
+      <span [id]="'details_'+ violationDetail?.ExportGrpFixedPenaltyTicket?.TicketNumber" class="hideDetailsRow">
+        <ion-row class="rowlabel">
+          <ion-label class="label-title fontSemiBold "> المركبة</ion-label>
+        </ion-row>
+        <ion-row class="rowValue fontBold f-18">
+          {{violationDetail?.ViolaterVehicel}}
+        </ion-row>
+        <ion-row class="rowlabel">
+          <ion-label class="label-title fontSemiBold"> مكان المخالفة</ion-label>
+        </ion-row>
+        <ion-row class="rowValue fontBold w-100 f-18"
+          *ngIf="violationDetail?.PlaceOfViolation?.indexOf(',')<=-1;else other_content">
+
+          {{violationDetail?.PlaceOfViolation}}
+        </ion-row>
+        <ng-template #other_content><ion-row class="rowValue fontBold w-100 f-18">
+            <app-map-preview (click)="$event.stopPropagation(); goToMap(violationDetail)"
+              [componentName]="'violation_statistics_'+violationDetail?.ExportGrpFixedPenaltyTicket?.TicketNumber"
+              class="w-100" *ngIf="violationDetail?.PlaceOfViolation"
+              [selectedLocation]="violationDetail?.PlaceOfViolation"></app-map-preview>
+          </ion-row></ng-template>
+
+        <ion-row class="rowlabel">
+          <ion-label class="label-title fontSemiBold "> المخالف</ion-label>
+        </ion-row>
+        <ion-row class="rowValue ">
+          <ion-label class="label-value fontBold f-18">
+            {{violationDetail?.ViolaterName}}
+          </ion-label>
+        </ion-row>
+        <ion-row class="rowlabel">
+          <ion-label class="label-title fontSemiBold "> التهم</ion-label>
+        </ion-row>
+        <ion-row class="rowValue ">
+          <span *ngFor="let v of violationDetail?.ViolationsRow">
+            <ion-label class="label-value fontBold f-18">
+              {{v.ExportGrpViolationType?.ArabicDescription}}
+            </ion-label>
+            <br />
+          </span>
+        </ion-row>
+        <ion-row class="rowlabel">
+          <ion-label class="label-title fontSemiBold "> الجهة المخالفة</ion-label>
+        </ion-row>
+        <ion-row class="rowValue ">
+          <ion-label class="label-value fontBold f-18">
+            {{violationDetail?.ExportGrpPublicOrganisation?.Name}}
+          </ion-label>
+        </ion-row>
+        <ion-row class="rowlabel">
+          <ion-label class="label-title fontSemiBold "> رصدت بواسطة</ion-label>
+        </ion-row>
+        <ion-row>
+          <ion-label class="label-value fontBold ">
+            {{captureby}}
+          </ion-label>
+        </ion-row>
+
+        <ion-row
+          *ngIf="violationDetail?.violationImgs?.Image1 != null || violationDetail?.violationImgs?.Image2 != null">
+          <div (click)="$event.stopPropagation();" class="mx-auto image-card my-4">
+            <swiper-container [modules]="swiperModules" dir="ltr"
+              [pagination]="{el: '.custom-pagination', clickable: true }" [navigation]="true" [loop]="false">
+              <swiper-slide class="slide-container" *ngIf="violationDetail?.violationImgs?.Image1 != null">
+                <img (click)="$event.stopPropagation();showImage(violationDetail?.violationImgs?.Image1)"
+                  [src]="'data:image/jpg;base64,' + violationDetail?.violationImgs?.Image1">
+              </swiper-slide>
+              <swiper-slide class="slide-container" *ngIf="violationDetail?.violationImgs?.Image2 != null">
+                <img (click)="$event.stopPropagation();showImage(violationDetail?.violationImgs?.Image2)"
+                  [src]="'data:image/jpg;base64,' + violationDetail?.violationImgs?.Image2">
+              </swiper-slide>
+            </swiper-container>
+          </div>
+          <div class="custom-pagination"></div>
+        </ion-row>
+      </span>
+
+    </ion-card>
+    <ion-infinite-scroll threshold="100px" (ionInfinite)="loadData($event)">
+      <ion-infinite-scroll-content>
+      </ion-infinite-scroll-content>
+    </ion-infinite-scroll>
+  </div>
+</ion-content>

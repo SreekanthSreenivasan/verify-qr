@@ -1,0 +1,7 @@
+{
+  "name": "RasedMobile",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

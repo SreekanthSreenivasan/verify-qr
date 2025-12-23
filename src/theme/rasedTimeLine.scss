@@ -1,0 +1,48 @@
+.item-col {
+    padding: 0px !important;
+    width: 40px !important;
+    text-align: center !important;
+    align-items: center !important;
+    display: grid !important;
+
+}
+
+.timeline-item {
+    width: 106% !important;
+    padding: 1rem 1rem 0.9rem 1rem !important;
+}
+
+.timeline-item-accident {
+    width: 117% !important;
+    padding: 1rem 1rem 0.9rem 1rem !important;
+}
+
+.timeline-icon {
+    height: 20px;
+    width: 18px;
+    // font-size: 18px;
+    font-size: 1.125em !important;
+    margin-bottom: 0.3rem;
+}
+
+.timeline-bar {
+    display: inline-block;
+    width: 100%;
+    margin: auto;
+    border-top: 1.5px solid var(--formBorderColor) !important;
+}
+
+.active-TimeLine-bar {
+    border-top: 1.5px solid var(--phoenix-primary-dark) !important;
+}
+
+.active-TimeLine {
+    color: var(--phoenix-primary-dark) !important;
+    border-color: var(--phoenix-primary-dark) !important;
+}
+
+.finished-TimeLine {
+    background-color: var(--phoenix-primary-dark) !important;
+    color: white;
+    border-color: var(--phoenix-primary-dark) !important;
+}

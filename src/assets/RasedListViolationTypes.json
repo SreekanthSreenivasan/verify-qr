@@ -1,0 +1,4833 @@
+[
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 1,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "30",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "1",
+            "ArabicDescription": "قيادة مركبة الية بدون رخصة سوق",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 2,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "30",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "1",
+            "ArabicDescription": "قيادة دراجة الية بدون رخصة سوق",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 3,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "30",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "قيادة مركبة الية برخصة لا تجيزها",
+            "Points": "3",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 4,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "30",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "قيادة مركبة الية برخصة تقرر سحبها",
+            "Points": "3",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 5,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "30",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "قيادة مركبة الية برخصة تقرر وقفها",
+            "Points": "3",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 6,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "30",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "1",
+            "ArabicDescription": "الرعونة بالقيادة و التعرض​  للخطر",
+            "Points": "4",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 7,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "30",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "1",
+            "ArabicDescription": "التفريط  بالقيادة و التعرض​ للخطر",
+            "Points": "4",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 8,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "30",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "1",
+            "ArabicDescription": "الاهمال بالقيادة و التعرض​ للخطر",
+            "Points": "4",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 9,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "30",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم الانتباه اثناءالقيادة",
+            "Points": "4",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 10,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "30",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم الوقوف وابلاغ الشرطة بفعل حاد",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 11,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "30",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "1",
+            "ArabicDescription": "مخالفة الاداب العامة",
+            "Points": "3",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 12,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "30",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "اصلاح حادث بدون اذن كتابي",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 13,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "30",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "العمل في الطرق دون تصريح من المرور",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 14,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "30",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "قيادة مركبة الية غير مرخص​ بها",
+            "Points": "3",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 15,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "30",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "مخالفة شروط اللوحات التجارية",
+            "Points": "3",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 16,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "30",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "1",
+            "ArabicDescription": "قيادة مركبة الية بدون لوحاتها",
+            "Points": "3",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 17,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "30",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "1",
+            "ArabicDescription": "قيادة مركبة بلوحات غير مصروفه",
+            "Points": "3",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 18,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "30",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "1",
+            "ArabicDescription": "تغير بعض​ او كل ارقام اللوحة",
+            "Points": "3",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 19,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "30",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "1",
+            "ArabicDescription": "قيادة مركبة بلوحات مزورة",
+            "Points": "3",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 20,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "30",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "اثبات بيانات غير حقيقية للتسير",
+            "Points": "3",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 21,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "30",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "اثبات بيانات غير حقيقة للرخصة",
+            "Points": "3",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 22,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "30",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "اثبات بيانات غير حقيقة للتصريح",
+            "Points": "3",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 23,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "30",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "اثبات بيانات غير حقيقة للترخيص",
+            "Points": "3",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 24,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "30",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "اثبات بيانات غير حقيقة لبدل فاقد",
+            "Points": "3",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 25,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "20",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "التسبب بحادث يضر بممتلكات الافراد",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 26,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "20",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "التسبب بحادث يضر بالمرافق العامة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 27,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "20",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "1",
+            "ArabicDescription": "استعمال السيارةالخاصة في النقل",
+            "Points": "2",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 28,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "20",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "تعمد تعطيل حركةالمرور في الطرقات",
+            "Points": "2",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 29,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "20",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "تعمد اعاقة حركة المرور في الطرقات",
+            "Points": "2",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 30,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "20",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "قيادة مركبة الية خالية من المكابح",
+            "Points": "2",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 31,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "20",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "قيادة مركبة الية يوجد خلل في مكابحها",
+            "Points": "2",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 32,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "20",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "قيادة مركبة الية بمكابح غير صالحة",
+            "Points": "2",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 33,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "20",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "تسليم المركبة لمن لا يحمل رخصة صالحة",
+            "Points": "2",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 34,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "20",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "تسليم المركبة لشخص​ بدون رخصة سوق",
+            "Points": "2",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 35,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "20",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "تسليم المركبة لشخص​ لا يحمل تصريح",
+            "Points": "2",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 36,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "قيادة مركبة الية دون علم مالكها",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 37,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "قيادة مركبةالية بلوحات غير واضحة",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 38,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "قيادة مركبة الية بلوحات غير مقروءة",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 39,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "قيادة مركبة الية بلوحة واحدة",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 40,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "قيادة مركبة الية مع تغير مكان اللوحه",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 41,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "قيادة مركبة الية مع تغير لون اللوحات",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 42,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "قيادة مركبةالية مع تغير شكل اللوحات",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 43,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "قيادة مركبةالية بدون تصريح",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 44,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "قيادة مركبة الية بتصريح انتهت مدتة",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 45,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "قيادة مركبة مخالف الشروط التصريح",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 46,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "مخالفة شروط الادخال الجمركي المؤقت",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 47,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عمل موكب بدون تصريح",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 48,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "مخالفة شروط تصريح الموكب",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 49,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الاشتراك في مواكب و تجمع دون اذن",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 50,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "مخالفة شروط تصريح التجمعات",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 51,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الامتناع عن تقديم رخصة سوق",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 52,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الامتناع عن تقديم اجازة تسير المركب",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 53,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الامتناع عن تقديم التصريح",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 54,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "مخالفة مركبات النقل لشروط الحمولة",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 55,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "مخالفة مركبات النقل لشروط الارتفاع",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 56,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "مخالفة مركبات النقل لشروط العرض",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 57,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "مخالفة مركبات النقل لشروط الطول",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 58,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "مخالفة مركبات النقل لشروط الوزن",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 59,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "1",
+            "ArabicDescription": "قيادة مركبة تصدر منهااصوات مزعجة",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 60,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "قيادة مركبة ينبعث منها دخان و رائحة",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 61,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "قيادة مركبة الية تتطاير حمولتها",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 62,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "قيادة مركبة تسيل منها مواد اشتعال",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 63,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "قيادة مركبة تسيل منها مواد مضرة",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 64,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "قيادة مركبة يسيل  منها مؤثر بالطريق",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 65,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "قيادة مركبة تساقط خطر على الاخرين",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 66,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "قيادة مركبة بها حادث يؤثر عليها",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 67,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "قيادة مركبة اطاراتها غير صالحة",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 68,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "استعمال مصابيح غير قانونية",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 69,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "استعمال مكبرات صوت غير قانونية",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 70,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "استعمال الات تنبيه غير قانونية",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 71,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الحاق اضرار بعلامات المرور",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 72,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الحاق اضرار بالاشارات الضوئية",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 73,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الحاق اضرار بالاجهزة المرورية",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 74,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "تغير معالم علامات المرور",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 75,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "تغير اماكن علامات المرور",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 76,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "تغيير اتجاهات علامات المرور",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 77,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "وضع ملصقات على علامات المرور",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 78,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "السير على الارصفة المخصصة للمشاة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 79,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الوقوف على الارصفة المخصصة للمشاة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 80,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "السير على طرق المشاة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 81,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الوقوف على طرق المشاة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 82,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الوقوف ليلا بالطرق دون اضاءة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 83,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الوقوف ليلا على الطرق دون عاكس",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 84,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "استعمال الانوار المبهرة للبصر",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 85,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "استعمال المصابيح الكاشفة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 86,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم التقيد بمدلول الخطوط الارضية",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 87,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم التقيد بمدلول العلامات المروية",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 88,
+            "Type": "1",
+            "Description": "DRIVING_ON_THE_SAFETY_LANE",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "السير على كتف الطريق",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 89,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الانعطاف عكس​ السير",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 90,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الدوران عكس​ السير",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 91,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الدخول عكس​ السير",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 92,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الرجوع عكس​ السير",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 93,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "قيادة مركبة بدون وثيقة تامين سارية",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 94,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم ابلاغ المرور عن تغيير محل الاقا",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 95,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم الابلاغ عن فقدان اجازة المركبة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 96,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم الابلاغ عن تلف اجازة تسير المركبة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 97,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "تغيير غرض​ استعمال المركبة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 98,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "1",
+            "ArabicDescription": "تغيير لون المركبة دون موافقة المرور",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 99,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "استبدال جزء جوهري دون موافقةالمرور",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 100,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "تجاوز الحد الأقصى للركاب - أجرة - باص",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 101,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الامتناع عن نقل الركاب - اجرة - باص",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 102,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "تقاضي أجر أكثر من المقرر - أجرة - باص",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 103,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "ترك الحيوانات دون حارس",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 104,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "مخالفة حارس​ الحيوانات  للقواعد",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 105,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "اهمال حارس​ الحيوانات  قيادتها",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 106,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "مخالفة المشاة لقواعد المرور",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 107,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "مخالفة قائدى الدراجات للقواعد",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 108,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم حمل اجازة المركبة اثناءالقيادة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 109,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم حمل رخصةالسوق اثناءالقيادة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 110,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم حمل التصريح اثناء القيادة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 111,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "السرعة اقل من الحد الادنى",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 112,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "قيادة مركبة دون اضاءة الانوار اللاز",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 113,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "ترك المركبة مهملة على الطرق",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 114,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "ترك المركبة مهملة على جوانب الطرق",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 115,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "ترك انقاض​ المركبة على الطرق",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 116,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "ترك انقاض​ المركبة على جوانب الطرق",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 117,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم ربط حزام الامان",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 118,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "0",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "1",
+            "ArabicDescription": "الوقوف  فى الأماكن المخصصة للمعاقين",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "N",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 119,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "وجود ركاب على الأجزاء الخارجية",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 120,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "قيادة مركبة فاقدة شروط الأمن",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 121,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عمل اضافات في أجزاء المركبة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 122,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "وصل شاصي المركبة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 123,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": " اجراء تعديل  في  جهاز القيادة",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 124,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "بروز الاطارات  خارج  جسم المركبة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 125,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "وجود  كسر  في  زجاج المركبة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 126,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "تركيب  ستائر داخل  المركبة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 127,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم  وجود مرآة عاكسة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 128,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم وجود مساحة مطر للزجاج الأمامي",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 129,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم وجود حواجز للشمس​ للزجاج الأمام",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 130,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم صلاحية لون المركبة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 131,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم صلاحية الأنوار الكاشفة في المركبة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 132,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم وجود الأنوار الكاشفة في المركب",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 133,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم صلاحية نور التلافي في المركب",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 134,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم وجود نور التلاقي في المركبة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 135,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم صلاحية أنوار الموضع في المركب",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 136,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم وجود أنوار الموضع في المركبة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 137,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم صلاحية نور المكابح  في المركبة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 138,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم وجود نور المكابح في المركبة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 139,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم صلاحية أنوار اللوحة الخلفية",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 140,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم وجود أنوار اللوحة الخلفيه",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 141,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم صلاحية انارة الرجوع الى الخلف",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 142,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم وجود انارة الرجوع الى الخلف",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 143,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم صلاحية الأنوار الدالة على الانعطاف",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 144,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم وجود الأنوار الدالة على الانعطاف",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 145,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم صلاحية الأنوار  في الدراجة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 146,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم وجود أنوار  في الدراجة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 147,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم صلاحية المصباح الأحمر في العربة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 148,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم وجود المصباح الأحمر في العربة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 149,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم صلاحية جهاز التنبيه",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 150,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم وجود حاجز التصادم (الدعامية)",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 151,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم وجود اطار احتياطى",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 152,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم وجود أدوات تصليح",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 153,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "تركيب اضافات",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 154,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "وضع كتابات",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 155,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "وضع ملصقات",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 156,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم كتابة الأرقام على الأبواب - الأج",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 157,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم وضع لوحة أجرة تضاء ليلا بالمركبة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 158,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم تزويد سيارة الأجرة بجهاز اطفاء",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 159,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم لبس​ الخوذة أثناء قيادة الدراجة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 160,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم وجود انارة كافية بنقل الركاب",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 161,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم وجود جهاز اطفاء بمركبة النقل",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 162,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم وجود صندوق اسعاف بالمركبة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 163,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم كتابة بيانات اللوحات - نقل ركاب",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 164,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم كتابة عدد الركاب على الأبواب",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 165,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم وضوح كتابةالأرقام وعددالركاب",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 166,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم وجود رباط أساسي للمقطورة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 167,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم وجود رباط اضافي مساعد للمقطورة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 168,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم وجود عمود الارتفاع",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 169,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم وضع شريط عاكس​ على مؤخرةالشاحنة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 170,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم وجود جهاز اطفاء في الشاحنة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 171,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم وجود أقفال لحاملةالحاويات",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 172,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم وجود سلاسل ربط للحاويات",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 173,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم وجود قضبان مساندة للحاويات",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 174,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم كتابة بيانات اللوحات - الشاحنات",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 175,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم كتابة الحمولة على الأبواب",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 176,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم وضوح كتابة الأرقام و الحمولة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 177,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم وجود منبهات  ضوئية بلون أصفر",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 178,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم تغطية الحمولة لحفظها من السقوط",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 179,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم ربط الحمولة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 180,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "استخدام أنوار حمراء في المقدمة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 181,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "استخدام أجهزة عاكسة حمراء بالمقدمة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 182,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "استخدام مواد عاكسة في  مقدمة المركبة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 183,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "استخدام أنوار بيضاء في المؤخرة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 184,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "استخدام مواد عاكسة غير حمراء",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 185,
+            "Type": "1",
+            "Description": "VIOLATING_POLICE_INSTRUCTIONS",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "مخالفة تعليمات  رجال  شرطة المرور",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 186,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "مخالة أوامر رجال شرطة حركة المرور",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 187,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "مخالفة ارشادات  رجال  شرطة المرور",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 188,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "انتهاء العمر الافتراضى لمركبة الاجرة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 189,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم وجود عداد تعرفة ركاب الاجرة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 190,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم تثبيت صورة الترخيص​ بالخلف",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 191,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم تثبيت  صورة فوتوغرافية للسائق",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 192,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم تثبيت صورة رقم المركبة بالخلف",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 193,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "مخالفة أوقات مرور الشاحنات",
+            "Points": "2",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 194,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم وضع ملصق التأمين",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 195,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم افساح الطريق لمركبات الطوارىء",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 196,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم افساح الطريق لمرور المواكب",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 197,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "استعمال المركبة في الاعلان",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 198,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "1",
+            "ArabicDescription": "الهروب  من الدورية",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 199,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "السرعة أقل من الحد الأقصى",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 200,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم التزام الجانب الأيمن للطريق",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 201,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم التزام الأيمن مع مركبة بالمضاد",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 202,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم افساح المجال لمركبةأخرى",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 203,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم التزام الأيمن عند الانعطاف يمينا",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 204,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم استعمال اشارة التنبيه للانعطاف",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 205,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم التحوط  للمرور الخلفى والامامي",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 206,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم التزام النقل الجانب الأيمن",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 207,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم ترك مسافة كافية بين المركبة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 208,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "استعمال الفرامل  فجأة دون مبرر",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 209,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم التزام الدراجات الجانب الايمن",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 210,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "التخطي و الرؤية غير  واضحة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 211,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "التخطي  مع  وجود عائق او خطورة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 212,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "التخطي مع شروع المركبة التى تتبعه",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 213,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "التخطي مع ابداء مركبة امامه بالتخطي",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 214,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم ترك مسافة جانبية كافية",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 215,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم العودة لليمين عند اتمام التخطي",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 216,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "التخطي في التقاطعات  و الدوارات",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 217,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "التخطي مع توقف رتل المركبات",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 218,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "التخطي مع توقف الرتل باشارة المرور",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 219,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "التخطي في المنحنيات",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 220,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "التخطي في المرتفعات",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 221,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "التخطي في الطرق الزلقة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 222,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "التخطي بالقرب من خطوط عبورالمشاة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 223,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "التخطي فى الاماكن المحظورة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 224,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم افساح المجال للمركبات المقابلة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 225,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "تخطي مركبات  نقل الركاب لبعضها",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 226,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "تخطي مركبات النقل لبعضها بالمدن",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 227,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "تسبب مركبات نقل الركاب بالعرقلة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 228,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "تسبب  مركبات  النقل بعرقلة السير",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 229,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم اعطاء أولوية المرور",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 230,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم اعطاء أولوية المرور للمشاة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 231,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "10",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "تظليل الزجاج خلافا للقانون",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 233,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم رد اللوحة عند الاستغناء  عنها",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 234,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم رد اللوحة عند انتهاء الترخيص",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 235,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم رد اللوحة عند سحب الترخيص",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 236,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم رداللوحة عند تصديرها نهائيا",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 237,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم ابلاغ المرور عن تلف اللوحة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 238,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم ابلاغ المرور عن فقد اللوحة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 239,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "جلوس  ​طفل في المقعد الأمامي",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 241,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم نقل الملكية للمالك الجديد",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 242,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "1",
+            "ArabicDescription": "استعمال المركبة في غير غرضها",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 243,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "ارتداء البرقع أو النقاب  بالقيادة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 244,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "ترك  ما يعوق  حركة  المرور على الطرق",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 245,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "ترك  ما يتسبب  في  قذارة الطرق",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 246,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "القاء مايعوق حركة المرور  بالطريق",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 247,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "القاء ما يتسبب في  قذارة الطرق",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 248,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "وضع مايعوق حركة المرور  بالطرق",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 249,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "وضع  ما يتسبب في قذارة الطرق",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 250,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "ترك المركبة وبها مفتاح  تشغيلها",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 251,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "النزول من المركبة دون انتباه",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 252,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الصعود للمركبة دون انتباه",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 253,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "ترك باب المركبة مفتوحا و تعرض​ للخطر",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 254,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "التطويل على المذياع بصوت مزعج",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 255,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "استعمال آلة التنبيه دون مبرر",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 256,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "التجول داخل المدن دون مبرر",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 257,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "التسبب  بازعاج  الآخرين",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 258,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "ممنوع الوقوف",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 259,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "ممنوع الانتظار",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 260,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الوقوف  فوق الجسور",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 261,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الوقوف  في الممرات العلوية",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 262,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الوقوف  في الانفاق",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 263,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الوقوف  في  نهر الطريق  بالمرتفعات",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 264,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الوقوف  في  نهر الطريق  بالمنحنيات",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 265,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الوقوف  في  نهر الطريق عند العلامات",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 266,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الوقوف في الأماكن التي تحجب الرؤية",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 267,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الوقوف أمام مداخل و مخارج المركبات",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 268,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الوقوف أمام مداخل ومخارج البانزين",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 269,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الوقوف أمام مداخل و مخارج المستشفي",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 270,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الوقوف أمام مداخل و مخارج الاسعاف",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 271,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الوقوف أمام مداخل و مخارج الاطفاء",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 272,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الوقوف أمام مداخل ومخارج الشرطة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 273,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الوقوف أمام مداخل مناطق عسكرية",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 274,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الوقوف أمام مداخل و مخارج المدارس",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 275,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "التسكير على الآخرين",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 276,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الوقوف صف ثاني",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 277,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "وقوف  مركبات النقل العام خارج المحطة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 278,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الوقوف  في محطات الركاب",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 279,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "وقوف سيارات الأجرة في غير  اماكنه",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 280,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عداد الانتظار",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 281,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم لبس​ النظارة الطبية",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 282,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "1",
+            "ArabicDescription": "قيادة الباجيات على الطريق",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 287,
+            "Type": "1",
+            "Description": "RED SIGNAL OFFENCE",
+            "PenaltyAmount": "50",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "تجاوز الاشارة الضوئية الحمراء",
+            "Points": "4",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 288,
+            "Type": "1",
+            "Description": "MULTIOVER SPEED SYSTEM",
+            "PenaltyAmount": "20",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "تجاوز السرعة بما لا يزيد عن 20 ك م",
+            "Points": "4",
+            "PunishmentAmount": "0",
+            "OverSpeed": "20",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 289,
+            "Type": "1",
+            "Description": "MULTIOVER SPEED SYSTEM",
+            "PenaltyAmount": "30",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "تجاوز السرعة بما لا يزيد عن 30 ك م",
+            "Points": "4",
+            "PunishmentAmount": "0",
+            "OverSpeed": "30",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 290,
+            "Type": "1",
+            "Description": "MULTIOVER SPEED SYSTEM",
+            "PenaltyAmount": "40",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "تجاوز السرعة  بما لا يزيد عن 40 ك م",
+            "Points": "4",
+            "PunishmentAmount": "0",
+            "OverSpeed": "40",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 291,
+            "Type": "1",
+            "Description": "MULTIOVER SPEED SYSTEM",
+            "PenaltyAmount": "50",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "تجاوز السرعة  بما يزيد عن 40 ك م",
+            "Points": "4",
+            "PunishmentAmount": "0",
+            "OverSpeed": "999",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 292,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "50",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "1",
+            "ArabicDescription": "السباق دون تصريح على الطرق",
+            "Points": "3",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 293,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "50",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "1",
+            "ArabicDescription": "مخالفة  شروط  تصريح السباق",
+            "Points": "3",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 294,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "50",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "1",
+            "ArabicDescription": "قيادة عكس​ السير في الطرق السريعة",
+            "Points": "4",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 295,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "50",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "1",
+            "ArabicDescription": "قيادة عكس​ السير في الطرق الدائرية",
+            "Points": "4",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 296,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "تلف رخصة السوق",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 297,
+            "Type": "1",
+            "Description": "RED SIGNAL OFFENCE (DIRECT)",
+            "PenaltyAmount": "50",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "1",
+            "ArabicDescription": "تجاوز اشارة ضوئية حمراء /  مباشرة/",
+            "Points": "4",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 298,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "استخدام هاتف باليد أثناء القيادة",
+            "Points": "2",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 300,
+            "Type": "1",
+            "Description": "EXPORT_TIME_LIMIT_VIOLATION",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "قيادة مركبة مخالفه لشروط التصدير",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 301,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "اعاقة حركة المرور بالطرقات العامة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 302,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "15",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "عدم سحب مركبة تعيق المرور",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 303,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الوقوف في تقاطع الطرق المحظورة",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 304,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "قيادة مركبة باجازة تسيير منتهية",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 306,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "مخالفة شروط الجر",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 307,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "الوقوف الغير  منتظم",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "Y"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 308,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "مخالفة أحكام و شروط  تأجير سيارات",
+            "Points": "0",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 309,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "حادث مرور احادي - اضرار مادية",
+            "Points": "0",
+            "PunishmentAmount": "5",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "",
+            "EvidenceFlag": "N"
+        }
+    },
+    {
+        "ExportGrpViolationTypeViolationType": {
+            "Code": 310,
+            "Type": "1",
+            "Description": "",
+            "PenaltyAmount": "5",
+            "ApplicablePeriod": "1",
+            "SeverityStatus": "2",
+            "ArabicDescription": "قيادة مركبة برخصة سوق منتهيه",
+            "Points": "1",
+            "PunishmentAmount": "0",
+            "OverSpeed": "0",
+            "AutoPayableFlag": "Y",
+            "EvidenceFlag": "N"
+        }
+    }
+]

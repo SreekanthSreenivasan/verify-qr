@@ -1,0 +1,21 @@
+<form [formGroup]="individualForm" class="m-0 p-0">
+  <ion-row class="form-group" formGroupName="InputCriteria">
+    <ion-row class="my-4">
+      <!-- individual  -->
+      <div class="form-floating">
+        <input class="form-control  fontBold" type="tel" maxlength="12"
+          [class]="isSubmited && NationalNumber.invalid ?'invalid':''" formControlName="CivilId" autocomplete="off"
+          aria-label="CivilId" aria-describedby="basic-addon1" placeholder="الرقم المدني / الموحد">
+        <i class="bi bi-x-circle cross" *ngIf="NationalNumber.value && NationalNumber.value !=''"
+          (click)="NationalNumber.setValue('');"></i>
+        <label class="fontMedium">الرقم المدني / الموحد</label>
+      </div>
+    </ion-row>
+    <ion-row class="my-5">
+      <button class="btn btn-submit btn-primary" [disabled]="!individualForm.valid || isSubmited"
+        (click)="get_individual_violations()">
+        بحث
+      </button>
+    </ion-row>
+  </ion-row>
+</form>

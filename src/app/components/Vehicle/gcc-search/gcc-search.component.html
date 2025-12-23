@@ -1,0 +1,130 @@
+<form [formGroup]="vehicleForeignerForm" class="m-0 p-0">
+  <ion-row class="form-group my-3">
+    <div class="form-floating mb-3">
+      <input class="form-control  shadow-none" type="text" readonly="true" [value]="countryLabel"
+        (click)="isCountryModalOpen =true" autocomplete="off" placeholder="الدولة" />
+      <label for="PlateCountryCode">الدولة</label>
+      <i class="bi bi-x-circle cross" *ngIf="countryLabel!=''" (click)="clearCountry()"></i>
+    </div>
+  </ion-row>
+
+
+  <ion-row class="form-group my-3" *ngIf="countryLabel!= ''">
+    <div class="form-floating mb-3">
+      <input class="form-control  shadow-none" type="text" readonly="true" [value]="categoryLabel"
+        (click)="openCategory()" autocomplete="off" placeholder="تصنيف" />
+      <label for="PlateCountryCode">تصنيف </label>
+      <i class="bi bi-x-circle cross" *ngIf="categoryLabel!=''" (click)="categoryLabel =''"></i>
+    </div>
+  </ion-row>
+
+  <ion-row class="form-group my-3" formGroupName="ImportGdc2moiMovementInformation">
+    <div class="form-floating mb-3">
+      <input class="form-control  shadow-none" id="PlateNumberGCC" type="tel" formControlName="PlateNumber"
+        autocomplete="off" placeholder="رقم اللوحة" (keypress)="digitsOnly($event)"
+        [class.invalid]=" this.vehicleForeignerForm.get('ImportGdc2moiMovementInformation').get('PlateNumber')?.invalid && isSubmited" />
+      <label for="PlateNumber">رقم اللوحة</label>
+      <i class="bi bi-x-circle cross"
+        *ngIf="vehicleForeignerForm.controls['ImportGdc2moiMovementInformation']['controls']['PlateNumber'].value !=''"
+        (click)="vehicleForeignerForm.controls['ImportGdc2moiMovementInformation']['controls']['PlateNumber'].setValue ('')">
+      </i>
+    </div>
+  </ion-row>
+
+  <ion-row class="form-group my-3" formGroupName="ImportViolationDetails" *ngIf="countryLabel!= '' && isUAECounty()">
+    <div class="form-floating mb-3">
+      <input class="form-control  shadow-none" id="ForeignPlateCode" type="text" [value]="plateCodeLabel"
+        formControlName="ForeignPlateCode" autocomplete="off" placeholder="لون اللوحة" (click)="openPlateCode()" />
+      <label for="ForeignPlateCode">لون اللوحة</label>
+      <i class="bi bi-x-circle cross"
+        *ngIf="vehicleForeignerForm.controls['ImportViolationDetails']['controls']['ForeignPlateCode'].value !=''"
+        (click)="vehicleForeignerForm.controls['ImportViolationDetails']['controls']['ForeignPlateCode'].setValue ('')">
+      </i>
+    </div>
+  </ion-row>
+
+
+  <ion-row class="form-group my-3" formGroupName="ImportViolationDetails" *ngIf="countryLabel!= ''&& !isUAECounty()">
+    <div class="form-floating mb-3">
+      <input class="form-control  shadow-none" id="ForeignPlateCharacters" type="text" maxlength="3"
+        [class.invalid]=" this.vehicleForeignerForm.get('ImportViolationDetails').get('ForeignPlateCharacters')?.invalid && isSubmited"
+        formControlName="ForeignPlateCharacters" autocomplete="off" placeholder="أحرف اللوحة"
+        oninput="this.value = this.value.toUpperCase()" (input)="onlyEnglish($event)" />
+      <label for="ForeignPlateCharacters">أحرف اللوحة</label>
+      <i class="bi bi-x-circle cross"
+        *ngIf="vehicleForeignerForm.controls['ImportViolationDetails']['controls']['ForeignPlateCharacters'].value !=''"
+        (click)="vehicleForeignerForm.controls['ImportViolationDetails']['controls']['ForeignPlateCharacters'].setValue ('')">
+      </i>
+    </div>
+  </ion-row>
+
+
+  <ion-row class="my-5">
+    <button class="btn btn-submit btn-primary" [disabled]="isSubmited" (click)="onForeignerSubmit()">
+      بحث
+    </button>
+  </ion-row>
+</form>
+
+
+<ion-modal #CountryModal [initialBreakpoint]="1" [breakpoints]="[0,1]" [isOpen]="isCountryModalOpen"
+  (willDismiss)="this.isCountryModalOpen = false" class="swiper-modal">
+  <div style="overflow-y: scroll !important;
+     overflow-x: hidden !important;height: 100% ;"> <ion-row class="my-4" *ngFor="let c of countries "
+      (click)="getPlateCategory(c?.PlateCountryCode,c?.PlateCountryNameAr)">
+      <ion-col size="2" class="text-center m-auto">
+        <img [src]="'./assets/flags/'+c?.PlateCountryName +'.svg'" width="30" alt="Flag of KSA">
+      </ion-col>
+      <ion-col size="10" class="m-auto">
+        <label class="label-value fontSemiBold">{{ c?.PlateCountryNameAr }} </label>
+      </ion-col>
+    </ion-row>
+  </div>
+</ion-modal>
+
+<ion-modal #CategoryModal canDismiss="true" [initialBreakpoint]="0.75" [breakpoints]="[0,0.75]"
+  [isOpen]="isCategoryModalOpen" (willDismiss)="this.isCategoryModalOpen = false">
+  <ion-content class="ion-padding">
+    <ion-row class="my-4" *ngFor="let category of foreignPlateCategories "
+      (click)="selectCategory(category?.Code,category?.Type,category?.color)">
+      <label class="label-value fontSemiBold">
+        {{category?.Type}} &nbsp; {{category?.color}}</label>
+    </ion-row>
+  </ion-content>
+</ion-modal>
+
+<ion-modal #PlateCodeModal canDismiss="true" [initialBreakpoint]="1" [breakpoints]="[0,1]"
+  [isOpen]="isPlateCodeModalOpen" (willDismiss)="this.isPlateCodeModalOpen = false">
+  <div style="overflow-y: scroll !important;
+     overflow-x: hidden !important;height: 100% ;" class="ion-padding"> <ion-row class="my-4"
+      *ngFor="let code of foreignPlateCodes " (click)="selectUAEPlateCode(code?.plateCode,code?.plateCodeColor)">
+      <label class="label-value fontSemiBold">
+        {{code?.plateCodeColor}}</label>
+    </ion-row>
+  </div>
+</ion-modal>
+
+<!--  -->
+<ion-modal #KuwaitiVehiclePopup [initialBreakpoint]="1" [isOpen]="isListVehiclePopupOpen" canDismiss="true"
+  [breakpoints]="[0,1]" (willDismiss)="isListVehiclePopupOpen =false">
+  <ion-header class="modalheader" style="border: none !important;">
+    <ion-row class="pt-5  px-3 m-0">
+      <ion-col size="10">
+        <ion-label class="modalTitle headerTitle fontBold me-3 f-18">المركبات المطابقة للبحث
+        </ion-label>
+      </ion-col>
+      <ion-col size="2">
+        <span class="leftbox fontBold ml-3">{{modalVehicleList?.length}}</span>
+      </ion-col>
+    </ion-row>
+    <app-search-bar [filterTerm]="filterTerm" (filterChanged)="filterChanged($event)"
+      [placeholderTitle]="'بحث في المركبات'"></app-search-bar>
+  </ion-header>
+  <div style="overflow-y: scroll !important;
+     overflow-x: hidden !important;height: 100% ;">
+    <app-gcclist [gccVehicles]="modalVehicleList"
+      [plateCategory]="vehicleForeignerForm.get('ImportViolationDetails').get('ForeignPlateCategory').value"
+      [plateCode]="this.vehicleForeignerForm.get('ImportViolationDetails').get('ForeignPlateCode').value"
+      [goToUrl]="goToUrl" [filterTerm]="filterTerm"></app-gcclist>
+  </div>
+</ion-modal>

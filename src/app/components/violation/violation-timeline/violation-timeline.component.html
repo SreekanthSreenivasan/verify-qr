@@ -1,0 +1,32 @@
+<ion-row class="timeline-item">
+  <ion-col size="5" class="p-0 d-flex m-auto">
+    <div class="timeline-item-bar position-relative">
+      <div class="icon-item icon-item-md rounded-7 border border-translucent"
+        [class]="confirmPhase ||resultPhase ?'finished-TimeLine': (createPhase? 'active-TimeLine':'')">
+        <i class="bi bi-pencil-square timeline-icon" [class]="confirmPhase ||resultPhase ?'active-TimeLine-bar':''"></i>
+      </div>
+    </div>
+    <div class="timeline-bar" [class]="confirmPhase || resultPhase ?'active-TimeLine-bar':''">
+
+    </div>
+  </ion-col>
+  <ion-col size="5" class="p-0 d-flex m-auto">
+    <div class="timeline-item-bar position-relative">
+      <div class="icon-item icon-item-md rounded-7 border border-translucent"
+        [class]="resultPhase?'finished-TimeLine':(confirmPhase?'active-TimeLine':'')">
+        <i class="bi bi-exclamation-square timeline-icon"></i>
+      </div>
+    </div>
+    <div class="timeline-bar" [class]="resultPhase ?'active-TimeLine-bar':''">
+
+    </div>
+  </ion-col>
+  <ion-col size="2" class="p-0 m-auto">
+    <div class="timeline-item-bar position-relative">
+      <div class="icon-item icon-item-md rounded-7 border border-translucent"
+        [class]="resultPhase ?'finished-TimeLine':''">
+        <i class="bi bi-clipboard-check timeline-icon"></i>
+      </div>
+    </div>
+  </ion-col>
+</ion-row>

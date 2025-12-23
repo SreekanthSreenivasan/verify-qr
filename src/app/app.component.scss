@@ -1,0 +1,23 @@
+::ng-deep{
+    .onboarding-buttons button:first-of-type,.onboarding-header{
+        display: none !important;
+    }
+    .mat-mdc-button-touch-target{
+        z-index: 1 !important;
+        &::before{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            content: 'التالي';
+            color: #ffff;
+            height: 100%;
+            width: 100%;
+            background-color: var(--phoenix-primary-dark);
+            top: 0;
+            left: 0;
+            border-radius: 5px;
+            width: 7rem;
+        }
+    }
+}

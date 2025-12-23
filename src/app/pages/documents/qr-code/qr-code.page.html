@@ -1,0 +1,96 @@
+<app-rased-header pageTitle="التحقق من صحة الوثائق"></app-rased-header>
+
+@if(scannedArrayData && returnCode){
+<ion-content>
+  <div class="statusType my-3">
+    <img *ngIf="returnCode == '1'"
+      [src]="isDark?'assets/img/documentsValidation/Valid-dark.svg':'assets/img/documentsValidation/Valid.svg'" />
+    <img *ngIf="returnCode == '2'"
+      [src]="isDark?'assets/img/documentsValidation/Invalid-dark.svg':'assets/img/documentsValidation/Invalid.svg'" />
+    <img *ngIf="returnCode == '3'"
+      [src]="isDark?'assets/img/documentsValidation/expired-dark.svg':'assets/img/documentsValidation/expired.svg'" />
+    <div [ngClass]="getClass(returnCode)" class="statusMessage fontBold">
+      {{returnMsg}}
+    </div>
+  </div>
+  <span>
+    <ion-card class="card rounded m-auto px-5 py-3 my-3 text-center align-items-center" style="width:95% "
+      *ngIf="returnCode == '1' && scannedArrayData?.resultEn['Document type'] === 'eVISA'">
+      <img class="user-photo rounded-circle m-auto" [src]="personalImage" (click)="showImage()">
+      <ion-row class="rowlabel">
+        <ion-col size="12" class="rowValue" style="margin-top: 1rem !important;">
+          <ion-label class="label-value fontBold" style="margin-top: 1rem !important; line-height: unset !important;">
+            {{ personName }}
+          </ion-label>
+        </ion-col>
+      </ion-row>
+    </ion-card>
+    <ion-card class="card rounded m-auto px-5 pt-3 my-3" style="width:95% " *ngIf="returnCode == '1'">
+      <span *ngFor="let resultAr of documentDetails;let index = index">
+        <span *ngIf="resultAr[0] !='الحالة' && resultAr[1]">
+          <ion-row class="rowlabel">
+            <ion-col size="12">
+              <ion-label class="label-title fontMedium">{{resultAr[0]}} </ion-label>
+            </ion-col>
+          </ion-row>
+          <ion-row class="rowValue">
+            <ion-col size="12">
+              <ion-label class="label-value fontBold">
+                {{ resultAr[1] }}
+              </ion-label>
+            </ion-col>
+          </ion-row>
+        </span>
+      </span>
+    </ion-card>
+    <ion-card class="card rounded m-auto p-5 my-3" style="width:95% " *ngIf="returnCode == '1'">
+
+      <span *ngFor="let dataAr of detailsAr">
+        <span *ngIf="!checkvalue(dataAr[1]);else arrayDiv">
+          <span class="m-0 p-0" *ngIf="['الإسم','سبب التأشيرة'].indexOf(dataAr[0]) == -1">
+            <ion-row class="rowlabel">
+              <ion-col size="12">
+                <ion-label class="label-title fontMedium">{{dataAr[0]}} </ion-label>
+              </ion-col>
+            </ion-row>
+            <ion-row class="rowValue">
+              <ion-col size="12">
+                <img [src]="'data:image/jpeg;base64,'+dataAr[1]" width="100" *ngIf="dataAr[0].indexOf('صورة')> -1">
+                <ion-label class="label-value fontBold" *ngIf="dataAr[0].indexOf('صورة')<= -1">
+                  {{ dataAr[1] }}
+                </ion-label>
+              </ion-col>
+            </ion-row>
+          </span>
+        </span>
+        <ng-template #arrayDiv>
+          <ion-row class="rowlabel" *ngIf="dataAr[0].indexOf('صورة')<= -1">
+            <ion-col size="12">
+              <ion-label class="label-title fontMedium">{{dataAr[0]}} </ion-label>
+            </ion-col>
+          </ion-row>
+          <span *ngIf="dataAr[0].indexOf('صورة')<= -1;else imageDiv">
+            <ion-col *ngFor="let v of dataAr[1]">
+              <span *ngFor="let values of getValueOfArray(v);let lRow=last">
+                <ion-row>
+                  <ion-col size="4" class="label-title fontMedium"> {{values[0]}}</ion-col>
+                  <ion-col class="rowValue label-value fontBold d-flex m-auto">{{values[1]}}</ion-col>
+                </ion-row>
+              </span>
+
+            </ion-col>
+            <br />
+          </span>
+        </ng-template>
+        <ng-template #imageDiv>
+          <ion-col size="12" *ngIf="dataAr[0]!='الصورة الشخصية'">
+            <img [src]="getImageData(dataAr[1])" width="100" *ngIf="dataAr[0].indexOf('صورة')> -1">
+          </ion-col>
+        </ng-template>
+      </span>
+
+    </ion-card>
+  </span>
+</ion-content>
+}
+  <app-violation-result-loading *ngIf="showLoader" class="custom-skeleton-loader"></app-violation-result-loading>

@@ -1,0 +1,44 @@
+.pinLabel {
+  font-size: 18px !important; //after new font
+}
+
+.grey {
+  color: var(--menuLbl);
+}
+
+.pinHeader {
+  min-height: 65px !important;
+  background: var(--phoenix-primary-dark) !important;
+  color: var(--phoenix-white) !important;
+  font-size: 17px !important;
+}
+
+.btn-outline-primary,
+.btn-outline-danger {
+  height: 35px !important;
+  width: 30% !important;
+  margin: 0 auto 16px !important;
+}
+
+.actionbtn {
+  height: 2.5rem !important;
+  border-radius: 6px !important;
+  margin-left: .4rem !important;
+  margin-right: .4rem !important;
+  width: 92% !important;
+  padding-top: 5px !important;
+}
+
+.closeDiv {
+  position: absolute !important;
+  top: .8rem;
+  right: .8rem;
+
+}
+
+
+.sign-out-btn {
+  background-color: var(--signoutBtn) !important;
+  color: #FFFFFF !important;
+  border: none !important;
+}

@@ -1,0 +1,42 @@
+<form [formGroup]="publicOrg_Form" class="m-0 p-0">
+  <ion-row class="form-group my-0" formGroupName="InputCriteria">
+    <ion-row class="my-4">
+      <!-- Govenmental  -->
+      <div class="form-floating">
+        <input class="form-control  fontBold" type="tel" [class]="isSubmited && PublicOrgNumber.invalid ?'invalid':''"
+          formControlName="PublicOrgNumber" autocomplete="off" aria-label="PublicOrgNumber"
+          aria-describedby="basic-addon1" placeholder="رقم الجهة">
+        <i class="bi bi-x-circle cross" *ngIf=" PublicOrgNumber.value && PublicOrgNumber.value !=''"
+          (click)="PublicOrgNumber.setValue('');"></i>
+        <label class="fontMedium">رقم الجهة</label>
+      </div>
+    </ion-row>
+    <ion-row class="my-3">
+      <div class="form-floating">
+        <input class="form-control fontBold" type="tel" [class]="isSubmited && selectedMonth.invalid ?'invalid':''"
+          formControlName="Month" autocomplete="off" aria-label="Month" readonly="true" (click)="OpenMonths()"
+          aria-describedby="basic-addon1" placeholder="شهر">
+        <i class="bi bi-x-circle cross" *ngIf="selectedMonth.value && selectedMonth.value !=''"
+          (click)="selectedMonth.setValue('')"></i>
+        <label class="fontMedium">شهر</label>
+      </div>
+    </ion-row>
+    <ion-row class="my-3">
+      <div class="form-floating">
+        <input class="form-control fontBold" type="tel" [class]="isSubmited && selectedYear.invalid ?'invalid':''"
+          formControlName="Year" autocomplete="off" aria-label="Year" readonly="true" (click)="OpenYears()"
+          aria-describedby="basic-addon1" placeholder="سنة">
+        <i class="bi bi-x-circle cross" *ngIf="selectedYear.value && selectedYear.value !=''"
+          (click)="selectedYear.setValue('')"></i>
+        <label class="fontMedium">سنة</label>
+      </div>
+    </ion-row>
+    <ion-row class="my-5">
+      <button class="btn btn-submit btn-primary" [disabled]="!publicOrg_Form.valid || isSubmited"
+        (click)="get_Governmental_violations()">
+        بحث
+      </button>
+    </ion-row>
+    <!-- Govenmental  -->
+  </ion-row>
+</form>

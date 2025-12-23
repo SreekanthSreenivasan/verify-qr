@@ -1,0 +1,17 @@
+@import "/src/theme/profile-pages.scss";
+
+// .indicator-modal {
+//     &::part(content) {
+//         top: -15% !important;
+
+//     }
+// }
+
+
+.vehicle-modal>.ion-page {
+    height: 70% !important;
+}
+
+.expired-Calender {
+    filter: brightness(0) saturate(100%) invert(35%) sepia(17%) saturate(667%) hue-rotate(187deg) brightness(95%) contrast(91%);
+}

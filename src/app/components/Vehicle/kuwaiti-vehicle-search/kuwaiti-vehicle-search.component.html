@@ -1,0 +1,43 @@
+<form [formGroup]="vehicleKuwaitiForm" class="m-0 p-0">
+  <ion-row class="form-group my-3">
+    <div class="form-floating" formGroupName="ImportVehiclePlate">
+      <input class="form-control  fontBold" type="tel" maxlength="6" formControlName="PlateNumber" autocomplete="off"
+        aria-label="PlateNumber" aria-describedby="basic-addon1" placeholder="رقم اللوحة"
+        (keypress)="digitsOnly($event)">
+      <label class="fontSemiBold">رقم اللوحة</label>
+      <i class="bi bi-x-circle cross" *ngIf="PlateNumberKuwaiti.value!=''"
+        (click)="PlateNumberKuwaiti.setValue('')"></i>
+    </div>
+  </ion-row>
+
+  <ion-row class="mt-5">
+    <button class="btn btn-submit btn-primary" [disabled]="isSubmited" (click)="onVehicleSubmit()">
+      بحث
+    </button>
+  </ion-row>
+</form>
+
+<!-- -------------------------------- -->
+
+<ion-modal #KuwaitiVehiclePopup [initialBreakpoint]="1" [isOpen]="isKuwaitiVehiclePopupOpen" canDismiss="true"
+  [breakpoints]="[0,1]" (willDismiss)="onWillDismiss()" class="vehicle-modal">
+
+  <ion-header class="modalheader" style="border: none !important;">
+    <ion-row class="pt-5  px-3 m-0">
+      <ion-col size="10">
+        <ion-label class="modalTitle headerTitle fontBold me-3 f-18">المركبات المطابقة للبحث
+        </ion-label>
+      </ion-col>
+      <ion-col size="2">
+        <span class="leftbox fontBold ml-3">{{kVehicles?.length}}</span>
+      </ion-col>
+    </ion-row>
+    <app-search-bar [filterTerm]="filterTerm" (filterChanged)="filterChanged($event)"
+      [placeholderTitle]="'بحث في المركبات'"></app-search-bar>
+  </ion-header>
+  <div style="overflow: scroll ;height: 100% ;">
+    <app-kuwaiti-vehicle-list-component [kVehicles]="kVehicles" [plateNumber]="plateNumber"
+      [goToUrl]="goToUrl">
+    </app-kuwaiti-vehicle-list-component>
+  </div>
+</ion-modal>
